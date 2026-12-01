@@ -152,13 +152,13 @@ function renderSheet(){
 /* ---------- stops ---------- */
 /* history, popular visits and food for a stop */
 function aboutBlock(id){const x=infoFor(id);if(!x)return null;
-  const foods=el("div",{class:"foods"},x.eat.map(([n,f])=>el("span",{class:"food"},n,f.includes("g")?el("span",{class:"fl",title:"Usually contains gluten (wheat/barley)",text:"G"}):null,f.includes("m")?el("span",{class:"fl",title:"Usually contains cow's milk",text:"M"}):null)));
+  const foods=el("div",{class:"foods"},x.eat.map(([n,f])=>el("span",{class:"food"},n,f.includes("m")?el("span",{class:"fl",title:"Usually contains cow's milk",text:"M"}):null)));
   return el("div",{class:"about"},el("p",{class:"hist",text:x.h}),
     el("div",{},el("div",{class:"eyebrow",style:"margin-bottom:4px",text:"Most popular"}),el("div",{class:"seeline",text:x.see.join(" · ")})),
     el("div",{},el("div",{class:"eyebrow",style:"margin-bottom:4px",text:"Eat & drink"}),foods),
-    picksFor(id)?el("div",{},el("div",{class:"eyebrow",style:"margin-bottom:4px",text:"Fish, seafood & vegetarian picks"}),
-      el("div",{class:"foods"},picksFor(id).map(([n,t,f])=>el("span",{class:"food "+(t==="f"?"fish":"veg")},el("span",{class:"kind",text:t==="f"?"🐟":"🌱","aria-label":t==="f"?"Fish or seafood":"Vegetarian"}),n,f.includes("g")?el("span",{class:"fl",title:"Usually contains gluten (wheat/barley)",text:"G"}):null,f.includes("m")?el("span",{class:"fl",title:"Usually contains cow's milk",text:"M"}):null)))):null,
-    el("div",{},el("div",{class:"muted",style:"font-size:12px;margin-top:4px",text:"G = usually has gluten (wheat/barley), M = usually has cow's milk. Recipes vary: ask."})))}
+    picksFor(id)?el("div",{},el("div",{class:"eyebrow",style:"margin-bottom:4px",text:"🐟 Fish & seafood picks (+ vegetarian)"}),
+      el("div",{class:"foods"},picksFor(id).map(([n,t,f])=>el("span",{class:"food "+(t==="f"?"fish":"veg")},el("span",{class:"kind",text:t==="f"?"🐟":"🌱","aria-label":t==="f"?"Fish or seafood":"Vegetarian"}),n,f.includes("m")?el("span",{class:"fl",title:"Usually contains cow's milk",text:"M"}):null)))):null,
+    el("div",{},el("div",{class:"muted",style:"font-size:12px;margin-top:4px",text:"M = usually has cow's milk. Recipes vary: ask."})))}
 const CASH_LBL={stock:"Get cash before you arrive",some:"Bring some cash",card:"Cards fine"};
 function cashLine(id){const c=CASH[id];if(!c)return null;
   return el("div",{class:"cash "+c.k},el("b",{text:"💵 "+CASH_LBL[c.k]}),el("span",{text:c.t}))}
@@ -240,7 +240,7 @@ function renderW(){
   const F=W.food;
   v.append(sec("Food",el("p",{text:F.need}),
     el("div",{class:"wtable"},...F.plan.map(r=>el("div",{class:"wtr"},...r.map((c,i)=>el("span",{class:i?"":"wtk",text:c}))))),
-    el("h4",{text:"Shopping list (gluten-free, no cow milk)"}),el("ul",{},...F.list.map(t=>el("li",{text:t}))),
+    el("h4",{text:"Shopping list"}),el("ul",{},...F.list.map(t=>el("li",{text:t}))),
     el("h4",{text:"Cost for two, 3 nights"}),
     el("div",{class:"wtable"},...F.cost.map(r=>el("div",{class:"wtr"},...r.map((c,i)=>el("span",{class:i?"":"wtk",text:c}))))),
     el("p",{class:"muted small",text:F.note})));
