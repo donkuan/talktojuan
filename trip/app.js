@@ -221,6 +221,16 @@ function renderW(){
         el("span",{class:"wmeta"},...[r[2]+" km","+"+r[3]+" m",r[4]+" mov.",r[5]+" total","off. "+r[6]].map(c=>el("span",{class:"wnum",text:c})))))),
     el("p",{class:"muted small",text:PACE.total}),
     el("ul",{class:"wtips"},...PACE.rules.map(t=>el("li",{text:t})))]));
+  const U=ULFOOD;
+  v.append(fold("tr:food",false,"wsec pacecard",[el("span",{class:"wh",text:"🥜 Ultralight food: most calories per gram"})],[
+    el("p",{class:"small",text:U.rule}),
+    el("div",{class:"wtable"},...U.tiers.map(r=>el("div",{class:"wtr"},el("span",{class:"wtk",text:r[0]}),el("span",{text:r[1]}),el("span",{class:"muted",text:r[2]})))),
+    el("h4",{text:"Dense meal templates (per person)"}),
+    el("div",{class:"wtable"},...U.meals.map(r=>el("div",{class:"wtr"},el("span",{class:"wtk",text:r[0]}),el("span",{text:r[1]}),el("span",{class:"muted",text:r[2]})))),
+    el("h4",{text:"Local options per country (approx. kcal/g)"}),
+    ...U.local.map(([c,where,l])=>el("div",{},el("b",{text:c}),el("div",{class:"muted small",text:where}),el("ul",{class:"wtips"},...l.map(t=>el("li",{text:t}))))),
+    el("h4",{text:U.bari.t}),el("ul",{class:"wcheck"},...U.bari.items.map(t=>el("li",{text:t}))),
+    el("p",{class:"muted small",text:U.src})]));
   // trek switcher
   v.append(el("nav",{class:"wjump tsw"},...TREKS.map(t=>el("a",{href:"#",class:S.trek===t.id?"on":"",onclick:e=>{e.preventDefault();S.trek=t.id;renderW()}},el("b",{text:t.title}),el("span",{text:`${fmt(t.dates[0])} – ${fmt(t.dates[1])}`})))));
   const W=TREKS.find(t=>t.id===S.trek);

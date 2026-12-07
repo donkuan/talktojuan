@@ -518,3 +518,33 @@ const STREK={id:"sal",title:"Salkantay trek",place:"Cusco region, Peru (guided)"
  src:"Distances and altitudes vary by agency (4-day Salkantay ~52–61 km). Standard figures from agency itineraries and trek guides; '~' marks estimates."
 };
 const TREKS=[WTREK,BTREK,STREK];
+
+/* Ultralight trek food: extracted from GearSkeptic's Hiker Food database v2.0 (1,039 products, kcal/g) + local options. */
+const ULFOOD={
+ rule:"Target ≥ 4.4 kcal/g (≈125 kcal/oz) for the whole food bag; ~3,000–3,500 kcal per person per day ≈ 650–750 g/day. Fat is 9 kcal/g, carbs and protein 4: the densest bags lean on fat.",
+ tiers:[
+  ["8–9 kcal/g","Olive oil, ghee/butter","Add 15–30 ml to every dinner: +130–270 kcal for almost no volume."],
+  ["6–7 kcal/g","Macadamias, pecans, pine nuts, coconut chips, coconut milk powder, nut butters (almond, peanut, cashew), 85% dark chocolate","The backbone of snacks and lunch."],
+  ["5–6 kcal/g","Peanuts, almonds, mixed nuts, potato chips, trail mix, peanut butter cups, shortbread, most chocolate bars, whole milk powder","Easy wins; chips are surprisingly dense (5.7)."],
+  ["4–5 kcal/g","Most bars, granola, cookies, crackers, salami, hard cheese, cup noodles/ramen, waffles","Fine as filler."],
+  ["< 4 kcal/g","Instant mash/rice/couscous/pasta (3.5–3.9), dried fruit (3–3.5), jerky (3), tortillas/bread (2.5–3), tuna pouches (1–2.4), fresh fruit, cans","Carry them, but always fortify with oil, cheese, nuts or milk powder."]
+ ],
+ meals:[
+  ["Breakfast","80 g instant oats + 30 g whole milk powder + 30 g nuts + 15 g coconut milk powder","~740 kcal / 155 g ≈ 4.8 kcal/g"],
+  ["Lunch","2 tortillas + 60 g peanut butter + 40 g salami or hard cheese","~800 kcal / 195 g ≈ 4.2 kcal/g"],
+  ["Snacks","100 g nuts + 50 g dark chocolate + 40 g chips","~1,100 kcal / 190 g ≈ 5.8 kcal/g"],
+  ["Dinner","100 g couscous or instant polenta/mash + 30 ml olive oil + 30 g almonds/pine nuts (+ tuna in oil for protein)","~800 kcal / 160 g ≈ 5.0 kcal/g (without tuna)"],
+  ["Day total","≈ 3,400 kcal","≈ 700 g ≈ 4.9 kcal/g"]
+ ],
+ local:[
+  ["🇦🇷 Argentina (Bariloche, Jujuy)","La Anónima, Carrefour, Día; dietéticas sell nuts by weight",
+   ["Maní tostado, almendras, nueces (nuts by weight at a dietética) ~6","Chocolate semi-amargo / 70% (Águila, Cofler, Rapanui in Bariloche) ~5.3","Mantequilla de maní (Maní King) ~6","Aceite de oliva in a small bottle ~8.8","Salamín picado grueso, queso reggianito / sardo (keep cold-ish, eat first) ~4","Alfajores (Havanna, Jorgito, Guaymallén) ~4.4","Leche en polvo entera ~5","Polenta instantánea (Presto Pronta), puré instantáneo (Maggi/Knorr), cuscús ~3.6 → add oil","Galletitas (Criollitas, Express) ~4.3; papas fritas ~5.5","Fish: atún / caballa / sardinas en aceite (cans or pouches) for protein"]],
+  ["🇧🇴 Bolivia (Uyuni jeep tour)","Markets in Tupiza / Uyuni",
+   ["Maní (often sold roasted in bags) ~6","Chocolate Para Ti ~5","Quinoa pops (light but low density ~3.8)","Galletas and chifles (plantain chips) ~5"]],
+  ["🇵🇪 Peru (Salkantay is catered: snacks only)","Cusco: San Pedro market, Mercado San Blas, supermarkets (Orión, Mass)",
+   ["Pecanas (from Ica) ~6.9, maní ~6, almendras","Chocolate Sublime / Cusco craft chocolate (70%) ~5.3","Cancha serrana (toasted corn) ~4.3, habas tostadas ~4","Chifles (plantain chips) ~5","Aguaymanto / mango deshidratado ~3.3","Fish: atún en aceite (Florida) for the bus days"]]
+ ],
+ bari:{t:"Shopping list for 2: Bariloche hut-to-hut (9–11 Dec: 2 breakfasts, 3 lunches, 2 dinners + snacks)",
+  items:["Oats 350 g + whole milk powder 150 g + coconut/nuts 100 g (breakfasts)","6 tortillas or 1 pan de campo + 250 g mantequilla de maní + 150 g salamín + 150 g queso duro (lunches)","Nuts mix 600 g + chocolate 70% 300 g + 2 bags papas fritas + 4 alfajores (snacks)","Cuscús or polenta instantánea 400 g + 100 ml olive oil + 2 cans/pouches atún en aceite + 2 stock cubes + 60 g reggianito (dinners)","Coffee/tea, sugar, salt; 1 gas canister (230 g)","≈ 3.6–4 kg food for both, ≈ 3,300 kcal pp/day (or eat dinner at Frey/Jakob: cash)"]},
+ src:"Densities from GearSkeptic's Hiker Food database v2.0 (03-2021), median per class: nut butter 5.9, nuts 5.7, candy 5.0, crackers 5.0, trail mix 4.9, bars 4.4, sides 3.6, meat 3.5, jerky 3.2, bread 2.7 kcal/g. Local values are approximate (typical labels)."
+};
