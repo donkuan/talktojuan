@@ -312,6 +312,15 @@ details.warn.done>summary b{text-decoration:line-through;color:var(--muted)}
 .pack details.psec>summary .cnt{font:500 12px var(--mono);color:var(--muted)}
 .pack details.psec.full>summary .cnt{color:var(--ok)}
 .pack details.psec[open]>summary{margin-bottom:8px}
+
+.tsw{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tsw a.on{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+@media (max-width:640px){.tsw span{display:block!important;font-size:11px}}
+.wchips div.mine{outline:2px solid var(--cl)}
+.did{margin:0 0 10px;padding:8px 10px;border-radius:8px;background:var(--sunk);font-size:14px}
+.pacecard>summary .wh{margin:0}
+.wlh.pace,.wl.pace{grid-template-columns:62px minmax(0,1fr) 72px 84px 72px 78px 84px}
+@media (max-width:640px){.wl.pace{grid-template-columns:62px minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -399,9 +408,9 @@ details.warn.done>summary b{text-decoration:line-through;color:var(--muted)}
     <div class="acct" id="acct"></div>
   </section>
 </div>
-<script src="data.js?v=25"></script>
-<script src="../firebase-config.js?v=25"></script>
-<script src="backend.js?v=25"></script>
-<script src="app.js?v=25"></script>
+<script src="data.js?v=26"></script>
+<script src="../firebase-config.js?v=26"></script>
+<script src="backend.js?v=26"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>

@@ -26,7 +26,7 @@ const STOPS=[
   days:{"2026-12-04":"Arrive from El Chaltén in the evening. Bed near the centre.","2026-12-05":"Easy day: sleep in, laundry, Laguna Nimez bird reserve walk, Glaciarium (ice museum) if the weather is bad.","2026-12-06":"Monte León penguins with Patagonia Chic (Sundays, Wednesdays, Fridays; ARS 250,000 pp): pickup 06:30, ~5 h through the steppe in a 4x4, penguin trail (1.5 h) among ~40,000 pairs of Magellanic penguins, Cabeza del León cliffs and sea-lion colony, Isla Monte León cormorants. Back late evening (~15 h day). Ask what the lunch is (fish if possible) or bring your own.","2026-12-07":"08:00 bus El Calafate → Bariloche via Ruta 40 (~28.5 h, overnight on the bus). Bring food for 2 lunches, dinner and breakfast, a thermos for hot water, 3 L water pp, warm layer, neck pillow, power bank.","2026-12-08":"On the bus; arrive Bariloche ~12:30."},
   acts:[["Monte León penguins (Patagonia Chic, Av. del Libertador 1568, 02902-497575)","wildlife"],["Laguna Nimez reserve (flamingos, black-necked swans)","easy"],["Glaciarium ice museum","culture"]]},
  {id:"bar1",name:"Bariloche + hut-to-hut trek",cc:"AR",from:"2026-12-08",to:"2026-12-12",short:"Bariloche",
-  days:{"2026-12-08":"Arrive ~12:30 by bus from El Calafate. Hotel on Av. Bustillo or near the centre. Afternoon: supermarket for trek food, gas canister, pesos (Frey is cash only), short walk to stretch the legs; check the weather.","2026-12-09":"Leave big bags at the hotel. ~09:00 bus to Villa Catedral, hike up to Refugio Frey (~12 km, ~750 m up, ~4 h). Late afternoon/evening (light until ~21:00): short guided climbing session on the Frey spires, if you still have the energy. Sleep at Frey.","2026-12-10":"Hut-to-hut day 2: Frey → Refugio San Martín at Laguna Jakob (~9 km, 6–10 h): easy scramble at the Cancha de Fútbol pass, then a long steep scree descent. Only in good weather; bad weather: walk back down from Frey.","2026-12-11":"Hut-to-hut day 3: down the Casa de Piedra valley to Colonia Suiza (~15 km, ~5 h), curanto lunch, bus back to Bariloche. Collect bags.","2026-12-12":"Morning bus to El Bolsón (~2 h)."},
+  days:{"2026-12-08":"Arrive ~12:30 by bus from El Calafate. Hotel on Av. Bustillo or near the centre. Afternoon: supermarket for trek food, gas canister, pesos (Frey is cash only), short walk to stretch the legs; check the weather.","2026-12-09":"Leave big bags at the hotel. ~08:00 bus 55 to Villa Catedral, hike up to Refugio Frey (~12 km, ~750 m up, ~4 h). Late afternoon/evening (light until ~21:00): short guided climbing session on the Frey spires, if you still have the energy. Sleep at Frey.","2026-12-10":"Hut-to-hut day 2: Frey → Refugio San Martín at Laguna Jakob (~9 km, 6–10 h): easy scramble at the Cancha de Fútbol pass, then a long steep scree descent. Only in good weather; bad weather: walk back down from Frey.","2026-12-11":"Hut-to-hut day 3: down the Casa de Piedra valley to Colonia Suiza (~15 km, ~5 h), curanto lunch, bus back to Bariloche. Collect bags.","2026-12-12":"Morning bus to El Bolsón (~2 h)."},
   acts:[["Hut-to-hut: Frey → Jakob → Colonia Suiza","hike"],["Guided half-day climbing on the granite spires at Refugio Frey (afternoon of 9 Dec; book a guide ahead)","climb"],["Curanto in Colonia Suiza","food"],["Optional extra: Jakob → Laguna Negra (hard, exposed)","hike"],["Cervecería Patagonia","food"]]},
  {id:"bol",name:"El Bolsón",cc:"AR",from:"2026-12-12",to:"2026-12-15",short:"Bolsón",
   days:{"2026-12-12":"Arrive late morning from Bariloche. Feria Regional, pick up the bib, check the mandatory kit, 20-min shake-out jog. Early night. Legs heavy from the trek? Consider the 15K.","2026-12-13":"RACE: Desafío Wayra 8K, 15K or 25K (06:00 start listed). Feria Regional and a brewery after.","2026-12-14":"Recovery day: sleep in, easy walk or swim at Lago Puelo, long lunch, craft beer in the evening.","2026-12-15":"Feria Regional in the morning, afternoon bus to Bariloche (~2 h)."},
@@ -387,3 +387,134 @@ const WTREK={
  },
  rules:["Stoves only in the designated cooking areas; any fire is banned (huge fines).","Camp only at your booked campsite; rangers check reservations.","Pack out all rubbish, including toilet paper.","Wind: never leave the tent unpegged, even for a minute.","Rangers/first aid at Central, Italiano and Paine Grande. Phone signal is almost nil; some refugios sell wifi."]
 };
+
+/* ---------- Multi-day treks (tab "Multi-day treks") ---------- */
+/* Your measured pace (Strava, W trek, full packs). */
+const PACE={
+ days:[
+  ["W day 1","Central + Base Torres","23.2","1,291","6:41","8:14","8–9 h"],
+  ["W day 2","Central → Cuernos","13.3","630","3:42","4:59","4–5 h"],
+  ["W day 3","Cuernos → Británico → Paine Grande (rain)","27.1","1,637","8:02","12:15","9–11 h"],
+  ["W day 4","Paine Grande → Grey and back","11.6","501","3:23","4:09","—"],
+  ["Chaltén","Poincenot overnight hike (packs)","13.5","688","3:51","5:19","~3 h"]
+ ],
+ total:"W trek total: 75.2 km, +4,059 m, 21 h 49 moving, 29 h 37 elapsed over 4 days.",
+ rules:[
+  "Moving speed with full packs: about 3.4–3.6 km/h including the climbs.",
+  "Breaks add about 35% (elapsed ≈ moving × 1.35).",
+  "Planning rule: elapsed hours ≈ (km + metres of climb ÷ 100) ÷ 3.9. Moving time: divide by 5.3 instead.",
+  "Versus signposted times: plan the upper end of the official time plus 10–25% (more in rain or on long days).",
+  "On technical scree or boulder terrain the formula is too optimistic: use the official times.",
+  "Above ~3,500 m add another 20–30%."
+ ]
+};
+Object.assign(WTREK,{id:"w",title:"W trek",place:"Torres del Paine, Chile",cc:"CL",src:"Distances and times are standard trail figures (Las Torres, CONAF, trekking guides). 'You did' = your Strava recording (distance includes walking around camps)."});
+[["23.2","+1,291 m","6:41","8:14"],["13.3","+630 m","3:42","4:59"],["27.1","+1,637 m","8:02","12:15"],["11.6","+501 m","3:23","4:09"]].forEach((a,i)=>{WTREK.days[i].actual=a});
+
+const BTREK={id:"bari",title:"Bariloche hut-to-hut",place:"Nahuel Huapi National Park, Argentina",cc:"AR",
+ dates:["2026-12-09","2026-12-11"],dir:"Villa Catedral → Refugio Frey → Refugio San Martín (Laguna Jakob) → Tambo Báez / Colonia Suiza",
+ stats:[["~35 km","walking"],["+1,600 m","total climb"],["3 days","2 nights"],["~2,000 m","high point (Cancha de Fútbol pass)"]],
+ nights:[
+  {d:"2026-12-09",site:"Refugio Frey (1,700 m)",op:"Club Andino Bariloche",as:"Own tent (camping) or bunk: still to book",paid:"—",meals:"Dinner/breakfast at the refugio, cash only; or cook yourself",facts:"Stone hut by Laguna Toncek under granite spires: Bariloche's climbing mecca. Reservations only up to 72 h in advance via the refugio's website."},
+  {d:"2026-12-10",site:"Refugio San Martín, Laguna Jakob (1,600 m)",op:"Club Andino Bariloche",as:"Own tent or bunk: still to book",paid:"—",meals:"Meals at the refugio (cash only) or cook yourself",facts:"Hut and camping by Laguna Jakob; Laguna Témpanos is 30–45 min above it (worth it if you have energy)."}
+ ],
+ before:[
+  "Trekking registration (free, mandatory) at nahuelhuapi.gov.ar for both days",
+  "Reserve Frey (opens 72 h before: from 6 Dec for the 9th) and Jakob",
+  "Pesos in cash for both refugios",
+  "Gas canister, food for 2 dinners, 2 breakfasts, 3 lunches (buy in Bariloche on the 8th)",
+  "Check the forecast: the Frey → Jakob traverse only in dry, calm weather; early December can still have snowfields at the pass (ask at Frey)",
+  "Getting back: no regular bus to Tambo Báez in December (line 11 only Jan–Feb). Walk the gravel road to Colonia Suiza or book a remís",
+  "Leave big bags at the Bariloche hotel; poles, gloves, sunhat, sunscreen"
+ ],
+ days:[
+  {n:1,d:"2026-12-09",t:"Up to Refugio Frey",sub:"Villa Catedral → Arroyo Van Titter → Laguna Toncek",km:"10–12",up:"+700–800 m",down:"",time:"4–5 h (official)",est:"~4 h 45 incl. breaks",pack:"Full packs",level:"Moderate",
+   legs:[
+    ["08:00","Bus 55 from Bariloche centre → Villa Catedral","","","45 min","Cash or SUBE card."],
+    ["09:00","Villa Catedral → along the lake shore traverse → Arroyo Van Titter","~6 km","~+150 m","2–3 h","Gentle traverse through forest, little height gain."],
+    ["11:30","Van Titter valley → Refugio Frey","~5 km","~+550 m","2 h","Steeper at the end; the last part is rocky."],
+    ["13:45","Refugio Frey","","","","Pitch the tent, lunch by Laguna Toncek."],
+    ["15:30","Optional: guided climbing session on the Frey spires","","","2–3 h","Light until ~21:00. Or walk up to Laguna Schmoll (30 min) to see tomorrow's route."]
+   ],
+   tips:["Your pace estimate: ~4 h 45 including breaks (formula: 11 km + 750 m).","Fill water at the streams; the refugio sells drinks (cash)."]},
+  {n:2,d:"2026-12-10",t:"Frey → Laguna Jakob traverse",sub:"Laguna Schmoll → Cancha de Fútbol pass → Rucaco valley → Laguna Jakob",km:"~9",up:"+530–700 m",down:"−700 m",time:"8–10 h (official)",est:"9–11 h (technical)",pack:"Full packs",level:"Hard (alpine, scree)",
+   legs:[
+    ["07:00","Frey → Laguna Schmoll","~1 km","+150 m","30–45 min","Boulders around the lake."],
+    ["08:00","Laguna Schmoll → Cancha de Fútbol pass (~2,000 m)","~2 km","+300 m","1.5–2 h","Steep, loose rock; easy scrambling with hands. Follow the paint marks."],
+    ["10:00","Pass → long scree descent into the Rucaco / Casa de Piedra valley","~2.5 km","−700 m","2–3 h","Steep and slippery, the crux of the day for knees. Poles help."],
+    ["13:00","Valley floor → climb to Laguna Jakob","~3.5 km","+250 m","2–3 h","Forest, river crossing, then up to the lake."],
+    ["16:30","Refugio San Martín (Laguna Jakob)","","","","Swim if brave, dinner, sunset over the lake."]
+   ],
+   tips:["Your formula would say ~4 h, but this is technical terrain: plan 9–11 h like the official 8–10 h.","Turn back to Frey if there is fog, strong wind or snow at the pass.","Start early; there is no water between the pass and the valley floor."]},
+  {n:3,d:"2026-12-11",t:"Down to Colonia Suiza",sub:"Laguna Jakob → Casa de Piedra valley → Tambo Báez → Colonia Suiza",km:"14 + 5–7",up:"+~150 m",down:"−800 m",time:"5–6 h + 1.5 h",est:"~4 h + 1.5 h",pack:"Full packs",level:"Easy–moderate",
+   legs:[
+    ["08:30","Optional: Laguna Témpanos before breakfast","~2 km","+150 m","1 h","Small glacier lake above Jakob."],
+    ["10:00","Jakob → down the Casa de Piedra valley → Tambo Báez","~14 km","−800 m","4–5 h","Long forest descent, a few river crossings (metal ladder and rope)."],
+    ["14:30","Tambo Báez → Colonia Suiza (gravel road)","5–7 km","","1.5 h","Or a pre-booked remís."],
+    ["16:00","Colonia Suiza → Bariloche by bus or remís","","","40 min","Collect bags, big dinner."]
+   ],
+   tips:["Your pace estimate for the descent: ~4 h to Tambo Báez.","Colonia Suiza is known for curanto: check if they serve it that day."]}
+ ],
+ rules:["Registration is mandatory; rangers can check it.","Camp only at the refugios. Carry out all rubbish.","Fires are banned; stoves only at the camping areas.","Weather turns fast: always carry rain jacket, warm layer, hat and gloves, even on a sunny morning."],
+ src:"Distances and times: Club Andino Bariloche / Parque Nacional Nahuel Huapi and trekking guides; sources vary (Frey–Jakob 9–9.3 km, 8–10 h). '~' marks estimates."
+};
+
+const STREK={id:"sal",title:"Salkantay trek",place:"Cusco region, Peru (guided)",cc:"PE",
+ dates:["2027-01-02","2027-01-05"],dir:"Challacancha → Soraypampa (Humantay Lake) → Salkantay pass → Chaullay → La Playa → Aguas Calientes → Machu Picchu",
+ stats:[["~60 km","walking"],["4,630 m","high point (Salkantay pass)"],["4 days","3 nights"],["+1,650 / −3,400 m","climb / descent"]],
+ nights:[
+  {d:"2027-01-02",site:"Soraypampa camp (~3,900 m)",op:"Your agency",as:"Through the agency (still to book)",paid:"—",meals:"Included (cook team)",facts:"Many agencies use glass-roofed 'sky domes' here. Cold at night (around 0 °C)."},
+  {d:"2027-01-03",site:"Chaullay / Collpapampa (~2,900 m)",op:"Your agency",as:"Through the agency",paid:"—",meals:"Included",facts:"Much warmer: you're entering the cloud forest."},
+  {d:"2027-01-04",site:"Aguas Calientes hotel (2,040 m)",op:"Your agency",as:"Through the agency",paid:"—",meals:"Dinner usually included",facts:"Hot springs in town; early night before Machu Picchu."}
+ ],
+ before:[
+  "Book the 4-day Salkantay through an agency, with Machu Picchu entry (5 Jan) and the train to Ollantaytambo",
+  "Ask: group size, mule weight allowance (usually 5–7 kg pp), sleeping bag rental, fish/vegetarian meals",
+  "Acclimatisation: you arrive in Cusco on 31 Dec; 2 nights at 3,400 m before a 4,630 m pass. Take it slow, drink a lot, decide on acetazolamide",
+  "Soles in cash for tips (guide, cook, muleteers), snacks and Aguas Calientes",
+  "Rainy season: full rain gear, pack cover, dry bags; mud and possibly snow on the pass",
+  "Passport (needed for the Machu Picchu ticket and the train)",
+  "Insect repellent for day 3 (sandflies in the cloud forest)"
+ ],
+ days:[
+  {n:1,d:"2027-01-02",t:"Humantay Lake",sub:"Cusco → Mollepata → Challacancha → Soraypampa, side trip to Humantay Lake",km:"12",up:"+670 m",down:"",time:"5–6 h",est:"~5–6 h (altitude)",pack:"Daypack (mules carry the rest)",level:"Moderate (altitude)",
+   legs:[
+    ["04:30","Pickup in Cusco, drive to Mollepata (breakfast) and Challacancha (3,350 m)","","","3 h","Sleep in the van."],
+    ["08:30","Challacancha → Soraypampa (3,900 m)","7 km","+550 m","3 h","Gentle climb on an old canal path."],
+    ["12:00","Lunch at camp","","","1 h",""],
+    ["13:00","Soraypampa → Humantay Lake (4,200 m) and back","3–5 km","+300 m","2.5–3 h","Short but steep at altitude: go slowly. Turquoise lake under the Humantay glacier."],
+    ["17:00","Camp, tea, dinner","","","","Early night: tomorrow is the big day."]
+   ],
+   tips:["Your formula gives ~4 h 45; add ~25% for altitude.","Walk slow enough to talk; that's the best altitude rule."]},
+  {n:2,d:"2027-01-03",t:"Salkantay pass",sub:"Soraypampa → Salkantay pass (4,630 m) → Huayracmachay → Chaullay",km:"22–23.5",up:"+730 m",down:"−1,730 m",time:"8–10 h",est:"9–10 h",pack:"Daypack",level:"Hard (altitude + long descent)",
+   legs:[
+    ["05:00","Wake-up tea, breakfast","","","",""],
+    ["06:00","Soraypampa → Salkantay pass (4,630 m)","~7 km","+730 m","3–4 h","Switchbacks ('Siete Culebras') next to the Salkantay glacier. Possible snow."],
+    ["10:00","Pass: photos, offering to the apu","","","30 min","Cold and windy: all layers."],
+    ["10:30","Pass → Huayracmachay (lunch, 3,850 m)","~7 km","−780 m","2 h","Rocky and steep."],
+    ["13:30","Huayracmachay → Chaullay / Collpapampa (2,900 m)","~8 km","−950 m","3 h","Into the cloud forest: orchids, waterfalls, warmer."],
+    ["17:00","Camp","","","","Hot shower at some camps."]
+   ],
+   tips:["The descent is long: poles and good knees.","Headache, nausea or confusion at the pass: go down, tell the guide."]},
+  {n:3,d:"2027-01-04",t:"Cloud forest to Aguas Calientes",sub:"Chaullay → La Playa → (van) Santa Teresa → Hidroeléctrica → walk the railway to Aguas Calientes",km:"~16 + 10",up:"+~250 m",down:"−1,000 m",time:"6–8 h walking",est:"~7 h",pack:"Daypack",level:"Easy–moderate",
+   legs:[
+    ["06:30","Chaullay → La Playa (2,100 m)","~16 km","small ups and downs","5 h","Along the Santa Teresa river, coffee and banana farms; coffee tasting stop."],
+    ["12:00","Lunch, van to Santa Teresa / Hidroeléctrica","","","1–1.5 h","Optional: Cocalmayo hot springs if the group stops there."],
+    ["14:00","Hidroeléctrica → Aguas Calientes along the railway","10 km","+150 m","2.5–3 h","Flat, first glimpses of Machu Picchu above you. Or take the train (extra cost)."],
+    ["17:30","Aguas Calientes hotel","","","","Dinner, briefing for Machu Picchu, early night."]
+   ],
+   tips:["Your formula: ~7 h of walking for ~26 km (mostly downhill/flat).","Sandflies: long sleeves or repellent."]},
+  {n:4,d:"2027-01-05",t:"Machu Picchu",sub:"Aguas Calientes → Machu Picchu → train to Ollantaytambo",km:"4–13",up:"+400–1,050 m",down:"",time:"4–8 h",est:"depends on add-ons",pack:"Daypack",level:"Easy–moderate",
+   legs:[
+    ["05:00","Bus up (25 min) or walk the stone stairs","~2 km","+400 m","1–1.5 h","Walking saves the bus fare; tough first thing."],
+    ["06:00","Guided visit of the citadel (your ticket's circuit)","~3 km","","2–3 h","Arrive early for the light and fewer people."],
+    ["09:00","Optional: Huayna Picchu or Machu Picchu Mountain (only with the right ticket)","2–4 km","+300–650 m","2–3 h","Steep stairs; Machu Picchu Mountain is longer, Huayna Picchu more vertical."],
+    ["13:00","Bus or walk down, lunch in Aguas Calientes","","","",""],
+    ["15:00","Train Aguas Calientes → Ollantaytambo","","","1.5–2 h","Sit on the left for river views."]
+   ],
+   tips:["Bring your passport and the ticket; no large backpacks or poles inside.","Rain is likely in the afternoon: do the add-on hike in the morning."]}
+ ],
+ rules:["Machu Picchu: fixed entry time and circuit; passport required.","Don't leave rubbish; carry a small bag for it.","Altitude: ascend slowly, drink 3–4 L a day, no alcohol on NYE + the 1st if you can help it."],
+ src:"Distances and altitudes vary by agency (4-day Salkantay ~52–61 km). Standard figures from agency itineraries and trek guides; '~' marks estimates."
+};
+const TREKS=[WTREK,BTREK,STREK];
