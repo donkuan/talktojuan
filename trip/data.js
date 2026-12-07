@@ -424,7 +424,7 @@ const BTREK={id:"bari",title:"Bariloche hut-to-hut",place:"Nahuel Huapi National
   "Pesos in cash for both refugios",
   "Gas canister, food for 2 dinners, 2 breakfasts, 3 lunches (buy in Bariloche on the 8th)",
   "Check the forecast: the Frey → Jakob traverse only in dry, calm weather; early December can still have snowfields at the pass (ask at Frey)",
-  "Getting back: no regular bus to Tambo Báez in December (line 11 only Jan–Feb). Walk the gravel road to Colonia Suiza or book a remís",
+  "Getting back: no bus at Tambo Báez itself. Walk 5.5 km to Puerto Moreno (Av. Bustillo km 10.5) for the frequent line 20, or 5 km to Colonia Suiza for line 10; or ask hikers at the Tambo Báez car park for a lift. Pay with SUBE or bank card/QR",
   "Leave big bags at the Bariloche hotel; poles, gloves, sunhat, sunscreen"
  ],
  days:[
@@ -450,8 +450,8 @@ const BTREK={id:"bari",title:"Bariloche hut-to-hut",place:"Nahuel Huapi National
    legs:[
     ["08:30","Optional: Laguna Témpanos before breakfast","~2 km","+150 m","1 h","Small glacier lake above Jakob."],
     ["10:00","Jakob → down the Casa de Piedra valley → Tambo Báez","~14 km","−800 m","4–5 h","Long forest descent, a few river crossings (metal ladder and rope)."],
-    ["14:30","Tambo Báez → Colonia Suiza (gravel road)","5–7 km","","1.5 h","Or a pre-booked remís."],
-    ["16:00","Colonia Suiza → Bariloche by bus or remís","","","40 min","Collect bags, big dinner."]
+    ["14:30","Tambo Báez → Puerto Moreno, Av. Bustillo km 10.5 (gravel road; or ask for a lift at the car park)","5.5 km","","1–1.5 h","Alternative: 5 km to Colonia Suiza (line 10, less frequent; curanto and beer there)."],
+    ["16:00","Line 20 bus Puerto Moreno → Bariloche centre","","","20–30 min","Frequent (Terminal – Centro – Llao Llao). Collect bags, big dinner."]
    ],
    tips:["Your pace estimate for the descent: ~4 h to Tambo Báez.","Colonia Suiza is known for curanto: check if they serve it that day."]}
  ],
