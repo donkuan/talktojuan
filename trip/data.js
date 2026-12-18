@@ -35,19 +35,16 @@ const STOPS=[
   days:{"2026-12-15":"Arrive from El Bolsón in the afternoon. Cerro Campanario at sunset, dinner at Fonda del Tío or Brava.","2026-12-16":"Easy morning by the lake, pack. 13:45 direct flight Bariloche → Córdoba (booked)."},
   acts:[["Circuito Chico by bike","bike"],["Cerro Campanario chairlift or walk","easy"],["Kayak or swim at Bahía López","easy"],["Llao Llao forest walk","easy"],["Catedral summer bike park","bike"],["Cerro López","hike"],["Tango: check if La Violetera or another milonga is on that week","dance"],["Cervecería Patagonia","food"]]},
  {id:"cor",name:"Córdoba",cc:"AR",from:"2026-12-16",to:"2026-12-17",short:"Córdoba",
-  days:{"2026-12-16":"Land ~16:00. Stay in the centre or Nueva Córdoba. Evening: Paseo del Buen Pastor, the Güemes craft fair and bars; try a fernet con coca.","2026-12-17":"Morning free walking tour of the old centre (book on GuruWalk, e.g. La Docta 'Old Córdoba', 2.5 h from Plaza San Martín, English or Spanish). Afternoon: Manzana Jesuítica guided visit (UNESCO), Archivo Provincial de la Memoria. Evening: night bus to Salta; leave bags at the hostel until then."},
+  days:{"2026-12-16":"Land ~16:00. Stay in the centre or Nueva Córdoba. Evening: Paseo del Buen Pastor, the Güemes craft fair and bars; try a fernet con coca.","2026-12-17":"Morning free walking tour of the old centre (book on GuruWalk, e.g. La Docta 'Old Córdoba', 2.5 h from Plaza San Martín, English or Spanish). Afternoon: Manzana Jesuítica guided visit (UNESCO), Archivo Provincial de la Memoria. Evening: night bus to Jujuy (20:30); leave bags at the hostel until then. Get pesos first (Western Union or ATM): about ARS 500,000 covers 18–21 Dec."},
   acts:[["Free walking tour, old centre","city"],["Manzana Jesuítica + Cripta Jesuítica","culture"],["Archivo Provincial de la Memoria (dictatorship history)","culture"],["Paseo del Buen Pastor + Güemes fair","easy"],["Early run in Parque Sarmiento (hot by midday)","easy"],["Lomito or chivito","food"],["Cuarteto night (weekends)","dance"]]},
- {id:"nb2",name:"Night bus to Salta",cc:"AR",from:"2026-12-17",to:"2026-12-18",short:"Bus",
-  days:{"2026-12-17":"Overnight bus Córdoba → Salta (~12–14 h, semicama/cama, from ~€46 pp). Water, snacks, warm layer, earplugs."},
+ {id:"nb2",name:"Night bus to Jujuy",cc:"AR",from:"2026-12-17",to:"2026-12-18",short:"Bus",
+  days:{"2026-12-17":"20:30 overnight bus Córdoba → Jujuy (~13–15 h, semicama/cama, roughly €45–60 pp, an estimate; buy by card online if you can). Water, snacks, warm layer, earplugs."},
   acts:[["Sleep","easy"]]},
- {id:"sla",name:"Salta",cc:"AR",from:"2026-12-18",to:"2026-12-19",short:"Salta",
-  days:{"2026-12-18":"Arrive ~08:00, drop bags, breakfast. Free walking tour from the cathedral (Salta Free Tour or 'Salta de Ensueño', 10:00 or 14:00). MAAM: the Inca children of Llullaillaco (check hours). Cabildo and Museo Histórico del Norte, Iglesia San Francisco. Evening: peña with live folk music (e.g. La Casona del Molino).","2026-12-19":"Early run (or cable car) up Cerro San Bernardo. Late-morning bus north (change at Jujuy terminal), stop in Purmamarca for the Paseo de los Colorados walk, then 30 min on to Tilcara."},
-  acts:[["MAAM: Llullaillaco Inca children","culture"],["Free walking tour","city"],["Cabildo + Museo Histórico del Norte","culture"],["Iglesia San Francisco","culture"],["Cerro San Bernardo (run up or cable car)","hike"],["Peña folk music night","night"],["Empanadas salteñas, locro, tamales","food"]]},
- {id:"til",name:"Tilcara & Purmamarca",cc:"AR",from:"2026-12-19",to:"2026-12-21",short:"Tilcara",
-  days:{"2026-12-19":"Arrive via Purmamarca in the afternoon (2,460 m). Empanadas and an early night.","2026-12-20":"Early: Garganta del Diablo hike (~3 h). Afternoon: Pucará de Tilcara and its museum. Peña in the evening. Alternative: Salinas Grandes trip via the 4,170 m Cuesta de Lipán (good for altitude).","2026-12-21":"Morning: Hornocal (14 colours, 4,350 m) via Humahuaca; be on Humahuaca's square at 12:00 for the clock-tower saint. Then bus to La Quiaca, walk across to Villazón, bus to Tupiza (~5 h total)."},
-  acts:[["Hornocal, Serranía de 14 Colores","hike"],["Garganta del Diablo, Tilcara","hike"],["Paseo de los Colorados, Purmamarca","easy"],["Salinas Grandes","tour"],["Pucará de Tilcara","city"],["Humahuaca at noon: the saint's figure blesses the square from the cabildo clock tower","culture"],["Peña folk music night","night"],["Humita, tamales, locro","food"]]},
+ {id:"til",name:"Tilcara",cc:"AR",from:"2026-12-18",to:"2026-12-21",short:"Tilcara",
+  days:{"2026-12-18":"Arrive at Jujuy terminal ~10:00–11:00 and go straight on to Tilcara (1.5–2 h, 2,460 m). Check in, easy afternoon: the town, Pucará de Tilcara (~1 h) and an early night after the bus.","2026-12-19":"Day trip to Purmamarca by colectivo (~40 min each way): Cerro de los Siete Colores, the 3 km Paseo de los Colorados and the craft market. Stop at Maimará on the way back (Paleta del Pintor). Late afternoon: Garganta del Diablo hike (~3 h round trip). Peña in the evening.","2026-12-20":"Hornocal and Humahuaca as one day trip. Colectivo to Humahuaca (~45 min), be on the square at 12:00 for the clock-tower saint, then taxi to Hornocal (30–40 min each way, 14 colours, 4,350 m; roughly €15–25 with waiting, an estimate) or join a tour from Tilcara. Lunch in Humahuaca, back in Tilcara for dinner.","2026-12-21":"Leave Tilcara ~07:00. Bus to La Quiaca (~3–3.5 h), walk across the border into Villazón (1–1.5 h with queues), then bus or shared car to Tupiza (2.5–3 h). About 8 h door to door."},
+  acts:[["Pucará de Tilcara","city"],["Purmamarca: Cerro de los Siete Colores + Paseo de los Colorados","easy"],["Maimará: Paleta del Pintor viewpoint","easy"],["Garganta del Diablo, Tilcara","hike"],["Hornocal, Serranía de 14 Colores","hike"],["Humahuaca at noon: the saint figure blesses the square from the cabildo clock tower","culture"],["Salinas Grandes (optional, long day via the 4,170 m Cuesta de Lipán)","tour"],["Peña folk music night","night"],["Humita, tamales, locro","food"]]},
  {id:"tup",name:"Tupiza",cc:"BO",from:"2026-12-21",to:"2026-12-22",short:"Tupiza",
-  days:{"2026-12-21":"Arrive from the border in the evening (2,950 m). Get bolivianos.","2026-12-22":"Morning: red canyons on foot or by bike (Quebrada de Palala, El Sillar, 2–3 h). Afternoon bus to Uyuni (~3–4 h)."},
+  days:{"2026-12-21":"Arrive from the border in the afternoon (2,950 m). Get bolivianos at an ATM.","2026-12-22":"Morning: red canyons on foot or by bike (Quebrada de Palala, El Sillar, 2–3 h). Afternoon bus to Uyuni (~3–4 h)."},
   acts:[["Quebrada de Palala + El Sillar","hike"],["Mountain-bike the canyons","bike"],["Horse ride, Butch Cassidy country","tour"],["Cañón del Inca","hike"],["Salteñas at the market","food"]]},
  {id:"uyu",name:"Uyuni",cc:"BO",from:"2026-12-22",to:"2026-12-23",short:"Uyuni",
   days:{"2026-12-22":"Arrive (3,650 m). Train cemetery at sunset, confirm the jeep tour, buy water and snacks."},
@@ -104,7 +101,7 @@ const PACK=[
 
 const WARNS=[
  {id:"w-frey",sev:"high",by:"2026-11-15",t:"Book Refugio Frey (9 Dec) and Refugio Jakob (10 Dec)",d:"Overnight stays need a confirmed reservation before you set out; summer beds go fast (Club Andino Bariloche). Also fill in the free, mandatory trekking registration of Nahuel Huapi National Park, and consider a guide for the Frey → Jakob section."},
- {id:"w-flights-dec2",sev:"high",by:"2026-12-15",t:"Book the night bus Córdoba → Salta (Thu 17 Dec) and the Peru flights",d:"Bariloche → Córdoba is booked (Wed 16 Dec, 13:45). Still to book: night bus Córdoba → Salta on the 17th, Arequipa → Cusco (31 Dec) and Cusco → Lima (7 Jan)."},
+ {id:"w-flights-dec2",sev:"high",by:"2026-12-20",t:"Book the Peru flights (night bus Córdoba → Jujuy is done)",d:"Bariloche → Córdoba is booked (Wed 16 Dec, 13:45). Night bus Córdoba → Jujuy on the 17th is sorted. Still to book: Arequipa → Cusco (31 Dec) and Cusco → Lima (7 Jan)."},
   {id:"w-uyuni",sev:"high",by:"2026-11-30",t:"Book the Uyuni → San Pedro jeep tour (23–25 Dec)",d:"3 days / 2 nights ending in San Pedro, roughly US$250–350 per person. Christmas week: book ahead and confirm it runs on 23 Dec. Park fee (Eduardo Avaroa reserve) is paid in cash on the day."},
  {id:"w-cusco-nye",sev:"high",by:"2026-11-15",t:"Book Cusco for New Year's Eve",d:"Prices climb and central rooms go first."},
  {id:"w-tasting",sev:"med",by:"2026-11-20",t:"Reserve a Lima tasting menu",d:"Central, Maido and Kjolle fill months ahead."},
@@ -142,7 +139,7 @@ const FESTS=[
 ];
 
 /* typical night-low / day-high in °C per stop and month (long-term averages, rounded; mountains and wind make it feel colder) */
-const CLIM={ba:{"11":[15,25],"12":[18,28]},cal:{"11":[4,15],"12":[6,18]},pn1:{"11":[4,13]},w:{"11":[3,13]},pn2:{"11":[4,13]},cal2:{"11":[4,15]},cal3:{"12":[6,18]},cha:{"11":[3,15],"12":[6,17]},rgl:{"12":[6,19]},ush:{"12":[3,12]},bar1:{"12":[7,21]},bol:{"12":[7,22]},bar:{"12":[7,21]},cor:{"12":[18,31]},nb2:{"12":[18,31]},sla:{"12":[16,28]},til:{"12":[10,25]},tup:{"12":[10,27]},uyu:{"12":[4,21]},jeep:{"12":[-10,15]},spa:{"12":[8,28]},bus:{"12":[18,26]},aqp:{"12":[9,23]},colca:{"12":[3,19]},aqp2:{"12":[9,23]},cus:{"12":[7,20],"01":[7,20]},sal:{"01":[0,17]},sv:{"01":[8,22]},par:{"01":[19,28]},lim:{"01":[19,28]}};
+const CLIM={ba:{"11":[15,25],"12":[18,28]},cal:{"11":[4,15],"12":[6,18]},pn1:{"11":[4,13]},w:{"11":[3,13]},pn2:{"11":[4,13]},cal2:{"11":[4,15]},cal3:{"12":[6,18]},cha:{"11":[3,15],"12":[6,17]},rgl:{"12":[6,19]},ush:{"12":[3,12]},bar1:{"12":[7,21]},bol:{"12":[7,22]},bar:{"12":[7,21]},cor:{"12":[18,31]},nb2:{"12":[18,31]},til:{"12":[10,25]},tup:{"12":[10,27]},uyu:{"12":[4,21]},jeep:{"12":[-10,15]},spa:{"12":[8,28]},bus:{"12":[18,26]},aqp:{"12":[9,23]},colca:{"12":[3,19]},aqp2:{"12":[9,23]},cus:{"12":[7,20],"01":[7,20]},sal:{"01":[0,17]},sv:{"01":[8,22]},par:{"01":[19,28]},lim:{"01":[19,28]}};
 const CNOTE={jeep:"Nights at the ~4,300 m refugio can drop to −10°C or colder; days are 15°C+ in the sun.",sal:"Camp at ~3,900 m is around freezing at night; the pass (~4,600 m) can be below zero.",cha:"Wind and shade make it feel colder.",w:"Wind chill can make it feel 5–10°C colder.",cal:"Wind makes it feel colder.",ush:"Wind and rain make it feel colder.",colca:"Colder in the early morning at the Cruz del Cóndor.",til:"Dry nights are cooler; afternoon storms are common.",cus:"Rainy season: dry mornings, showers in the afternoon.",sv:"Rainy season: dry mornings, showers in the afternoon."};
 
 /* schematic map */
@@ -156,8 +153,9 @@ const PLACES=[
  {id:"bar",n:"Bariloche",lon:-71.3,lat:-41.13,stops:["bar1","bar"],lab:"r",major:1},
  {id:"bol",n:"El Bolsón",lon:-71.53,lat:-41.96,stops:["bol"],lab:"r"},
  {id:"cor",n:"Córdoba",lon:-64.18,lat:-31.42,stops:["cor","nb2"],lab:"r",major:1},
- {id:"slt",n:"Salta",lon:-65.41,lat:-24.79,stops:["sla"],lab:"l",major:1},
  {id:"til",n:"Tilcara",lon:-65.40,lat:-23.58,stops:["til"],lab:"r",major:1},
+ {id:"pur",n:"Purmamarca (day trip)",lon:-65.50,lat:-23.74,stops:["til"],lab:"l"},
+ {id:"hum",n:"Humahuaca + Hornocal (day trip)",lon:-65.35,lat:-23.20,stops:["til"],lab:"r"},
  {id:"tup",n:"Tupiza",lon:-65.72,lat:-21.44,stops:["tup"],lab:"r",major:1},
  {id:"uyu",n:"Uyuni",lon:-66.83,lat:-20.46,stops:["uyu"],lab:"r",major:1},
  {id:"jeep",n:"Salar + lagoons (jeep)",lon:-67.78,lat:-22.2,stops:["jeep"],lab:"l"},
@@ -171,8 +169,8 @@ const PLACES=[
  {id:"par",n:"Paracas",lon:-76.25,lat:-13.83,stops:["par"],lab:"r"},
  {id:"lim",n:"Lima",lon:-77.04,lat:-12.05,stops:["lim"],lab:"l",major:1}
 ];
-const WAY={mleon:[-68.9,-50.34],calama:[-68.93,-22.46],cal:[-72.27,-50.34]};
-const SEGS=[["ba","cal","flight"],["cal","pn","road"],["pn","w","foot"],["w","pn","road"],["pn","cal","road"],["cal","cha","road"],["cha","cal","road"],["cal","mleon","road"],["mleon","cal","road"],["cal","bar","road"],["bar","bol","road"],["bol","bar","road"],["bar","cor","flight"],["cor","slt","road"],["slt","til","road"],["til","tup","road"],["tup","uyu","road"],["uyu","jeep","road"],["jeep","spa","road"],["spa","ari","road"],["ari","aqp","road"],["aqp","col","road"],["col","aqp","road"],["aqp","cus","flight"],["cus","sal","foot"],["sal","sv","foot"],["sv","cus","road"],["cus","lim","flight"],["lim","par","road"],["par","lim","road"]];
+const WAY={juj:[-65.30,-24.19],mleon:[-68.9,-50.34],calama:[-68.93,-22.46],cal:[-72.27,-50.34]};
+const SEGS=[["ba","cal","flight"],["cal","pn","road"],["pn","w","foot"],["w","pn","road"],["pn","cal","road"],["cal","cha","road"],["cha","cal","road"],["cal","mleon","road"],["mleon","cal","road"],["cal","bar","road"],["bar","bol","road"],["bol","bar","road"],["bar","cor","flight"],["cor","juj","road"],["juj","til","road"],["til","tup","road"],["tup","uyu","road"],["uyu","jeep","road"],["jeep","spa","road"],["spa","ari","road"],["ari","aqp","road"],["aqp","col","road"],["col","aqp","road"],["aqp","cus","flight"],["cus","sal","foot"],["sal","sv","foot"],["sv","cus","road"],["cus","lim","flight"],["lim","par","road"],["par","lim","road"]];
 const VIEWS={all:[-82,-54,-56,-10],south:[-76.5,-56,-56,-32],north:[-79.5,-61.5,-25.2,-11]};
 
 /* About each place: short history, most popular visits, local food and drink.
@@ -206,11 +204,8 @@ const INFO={
  cor:{h:"Founded in 1573, Córdoba became the Jesuits' base in the region: their Manzana Jesuítica and the estancias around the city are a UNESCO site, and the university (1613) is Argentina's oldest, hence the nickname La Docta. The 1918 university reform and the 1969 Cordobazo uprising started here. The Archivo Provincial de la Memoria is in a former clandestine detention centre of the last dictatorship.",
   see:["Manzana Jesuítica and the Cripta Jesuítica","Cathedral and Cabildo on Plaza San Martín","Archivo Provincial de la Memoria","Paseo del Buen Pastor and the Capuchin church","Güemes neighbourhood"],
   eat:[["Lomito sandwich","g"],["Chivito (roast goat)",""],["Fernet con coca",""],["Alfajor cordobés","g"]]},
- sla:{h:"Founded in 1582. In the independence wars General Martín Miguel de Güemes and his gaucho militias held off royalist armies from Upper Peru for years; his remains lie in the cathedral's Panteón de las Glorias del Norte. The MAAM shows the Children of Llullaillaco: three Inca children offered around 1500 on a 6,739 m volcano and found in 1999, among the best-preserved mummies in the world.",
-  see:["MAAM (High Mountain Archaeology Museum)","Cathedral and Panteón de las Glorias del Norte","Cabildo + Museo Histórico del Norte","Iglesia San Francisco","Cerro San Bernardo","A peña folk music night"],
-  eat:[["Empanadas salteñas","g"],["Locro",""],["Tamales and humita","m"],["Torrontés wine from Cafayate",""]]},
- til:{h:"The Quebrada de Humahuaca has been a trade route for about 10,000 years and is a UNESCO cultural landscape. The Pucará fortress was built by local peoples before the Incas, who later used it. During the independence wars the valley saw years of fighting.",
-  see:["Pucará de Tilcara","Garganta del Diablo","Purmamarca's Hill of Seven Colours","Salinas Grandes","Hornocal (14 colours)","Humahuaca's noon clock-tower saint"],
+ til:{h:"The Quebrada de Humahuaca is a gorge of about 150 km that has served as a trade and llama-caravan route for roughly 10,000 years, later part of the Inca road network; UNESCO listed it as a cultural landscape in 2003. TILCARA (2,460 m) is the valley's small cultural hub: a walkable adobe town with museums, peñas and the Pucará, a hilltop fortress of the local Tilcara people that the Incas later used. PURMAMARCA (about 2,300 m) is a tiny village of a few hundred people around a plaza, under the striped Cerro de los Siete Colores; its name is usually translated from Quechua as 'village of the virgin land'. HUMAHUACA (2,980 m) is the valley's old colonial trading town and the coldest of the three. In 1812 General Belgrano ordered the people of Jujuy to burn their crops and leave with him ahead of the royalist army (the Éxodo Jujeño), and a big monument above the town commemorates it. JUJUY, the provincial capital in the lowlands, is only your bus connection.",
+  see:["Tilcara: Pucará and the town's museums","Tilcara: Garganta del Diablo","Purmamarca: Cerro de los Siete Colores and the Paseo de los Colorados","Maimará: Paleta del Pintor viewpoint","Humahuaca: old centre and the noon clock-tower saint","Hornocal (14 colours, 4,350 m)","Salinas Grandes (optional long day)"],
   eat:[["Humita (sweetcorn)","m"],["Tamales",""],["Locro (corn and meat stew)",""],["Empanadas salteñas/jujeñas","g"],["Llama meat",""],["Quinoa",""],["Api (hot purple-corn drink)",""],["Torrontés wine from Cafayate",""]]},
  tup:{h:"A colonial-era town in Bolivia's Chichas region, surrounded by red rock canyons. In 1908 Butch Cassidy and the Sundance Kid robbed a mine payroll near here and died days later in nearby San Vicente.",
   see:["Quebrada de Palala and El Sillar","Puerta del Diablo","Cañón del Inca","Horse rides through the canyons"],
@@ -261,9 +256,8 @@ const PICKS={
  ush:[["Centolla (king crab)","f",""],["Merluza negra (toothfish)","f",""],["Mejillones (Beagle Channel mussels)","f",""],["Cazuela de mariscos (seafood stew)","f",""],["Trout","f",""]],
  bar1:[["Ahumados: smoked trout and salmon platter","f",""],["Grilled trout","f",""],["Cheese fondue","v","gm"],["Wild mushroom dishes","v",""],["Berry desserts","v","m"]],
  cor:[["Trout from the sierras (on many menus)","f",""],["Vegetable empanadas","v","g"]],
- sla:[["Surubí (river fish) where offered","f",""],["Humita en chala","v","m"],["Vegetable tamales","v",""]],
  bol:[["Smoked trout","f",""],["Organic veg and berries at the Feria","v",""],["Vegetable empanadas","v","g"]],
- til:[["Humita (sweetcorn)","v","m"],["Quinoa croquettes and salads","v",""],["Tamales de verdura (ask)","v",""],["Andean potatoes (papas andinas)","v",""],["Locro, vegetarian version (ask)","v",""]],
+ til:[["Trucha (trout), a few restaurants serve it: ask","f",""],["Humita (sweetcorn)","v","m"],["Quinoa croquettes and salads","v",""],["Tamales de verdura (ask)","v",""],["Andean potatoes (papas andinas)","v",""],["Locro, vegetarian version (ask)","v",""]],
  tup:[["Sopa de quinua (ask for a veg broth)","v",""],["Api with a cheese pastel","v","gm"]],
  uyu:[["Quinoa risotto","v","m"],["Quinoa soup","v",""]],
  jeep:[["Tell the agency you want vegetarian or fish meals","v",""]],
@@ -293,11 +287,10 @@ const CASH={
  bar1:{k:"stock",t:"Get pesos in Bariloche on 9 Dec for the hut-to-hut trek AND El Bolsón: Refugio Frey takes cash only at the hut (about ARS 49,000 per night last Dec, plus meals); expect the same at Jakob."},
  bol:{k:"some",t:"The market and small places mostly take cash. El Bolsón has ATMs, but they get queues around race weekend: bring pesos from Bariloche."},
  bar:{k:"card",t:"Cards fine."},
- cor:{k:"card",t:"Cards and ATMs everywhere."},
- nb2:{k:"card",t:"Buy water and snacks before boarding."},
- sla:{k:"card",t:"Last big-city ATMs before Tilcara and Bolivia: withdraw enough pesos for Tilcara and Purmamarca here."},
- til:{k:"some",t:"Tilcara has Link and Banelco ATMs in the centre; Purmamarca has one ATM on the main square, which can run dry. Get pesos in Salta. Spend your last pesos before Bolivia, or change them into bolivianos at the exchange offices in Villazón, just across the border."},
- tup:{k:"stock",t:"Get bolivianos at the Villazón border or in Tupiza. Have everything for Bolivia before the tour: the tour balance (some operators want USD cash), park fees (Eduardo Avaroa Bs 150, Incahuasi Bs 30, Polques Bs 6 per person) and about Bs 350 per person for extras. Bolivia's Enlace ATMs can dispense USD or bolivianos."},
+ cor:{k:"some",t:"Cards and ATMs everywhere. Get pesos before the bus (Western Union or ATM): about ARS 500,000 (~€270, estimate) covers Jujuy, Tilcara, the day trips and the buses to the border. Don't take more: leftover pesos are hard to use in Bolivia."},
+ nb2:{k:"card",t:"Buy water and snacks before boarding. Pay the ticket by card if the company allows it."},
+ til:{k:"some",t:"Tilcara has Link and Banelco ATMs in the centre; Purmamarca and Humahuaca have few ATMs and they can run dry, so bring enough pesos from Córdoba. Spend your last pesos before Bolivia, or change them into bolivianos at the exchange offices in Villazón, just across the border."},
+ tup:{k:"stock",t:"Get bolivianos at the Villazón border or in Tupiza. Backup if ATMs are empty: a Western Union transfer to yourself can be collected at Banco Unión (bring your passport; agencies often close 1–2 h at lunch). Have everything for Bolivia before the tour: the tour balance (some operators want USD cash), park fees (Eduardo Avaroa Bs 150, Incahuasi Bs 30, Polques Bs 6 per person) and about Bs 350 per person for extras. Bolivia's Enlace ATMs can dispense USD or bolivianos."},
  uyu:{k:"stock",t:"Uyuni has few ATMs and they are unreliable. Arrive with the cash for park fees and extras. Spend your last bolivianos before Chile: they are almost impossible to change later."},
  jeep:{k:"stock",t:"No ATMs or cards for 3 days. Cash bolivianos for park fees, toilets, water and snacks."},
  spa:{k:"some",t:"Tours and most restaurants take cards. Few ATMs, which can be empty after Christmas: use your leftover Chilean pesos from Puerto Natales."},
