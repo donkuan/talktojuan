@@ -71,7 +71,7 @@ const STOPS=[
   days:{"2026-12-31":"New Year's Eve: rest, then Plaza de Armas at midnight (wear yellow). Keep the drinks light at 3,400 m.","2027-01-01":"Rest day before the trek: San Pedro market, San Blas, gentle walk up to Sacsayhuamán. Trek briefing, pack the duffel."},
   acts:[["Sacsayhuamán on foot","easy"],["San Pedro market","food"],["San Blas neighbourhood","city"],["Folk dance show at Centro Qosqo de Arte Nativo (evenings, Av. El Sol; included in the boleto turístico)","culture"],["Plaza de Armas at midnight on NYE","night"],["Free salsa lessons ~21:00–23:00 at Mythology, Inka Team or Anka (keep it light before the trek)","dance"]]},
  {id:"sal",name:"Salkantay trek",cc:"PE",from:"2027-01-02",to:"2027-01-05",short:"Salkantay",
-  days:{"2027-01-02":"Trek day 1: early pickup to Soraypampa, side hike to Humantay Lake (~4,200 m). Camp ~3,900 m.","2027-01-03":"Trek day 2: over Salkantay pass (~4,600 m) beside the glacier, long descent.","2027-01-04":"Trek day 3: down into cloud forest, coffee farms; on to Aguas Calientes.","2027-01-05":"Machu Picchu at sunrise, then train to Ollantaytambo."},
+  days:{"2027-01-02":"Trek day 1: early pickup to Soraypampa, side hike to Humantay Lake (~4,200 m). Lodge at Soraypampa, ~3,900 m.","2027-01-03":"Trek day 2: over Salkantay pass (~4,600 m) beside the glacier, long descent.","2027-01-04":"Trek day 3: down into cloud forest, coffee farms; on to Aguas Calientes.","2027-01-05":"Machu Picchu at sunrise, then train to Ollantaytambo."},
   acts:[["Humantay Lake","hike"],["Salkantay pass at sunrise","hike"],["Machu Picchu: Huayna Picchu or Machu Picchu Mountain add-on","hike"],["Hot springs in Aguas Calientes","easy"]]},
  {id:"sv",name:"Sacred Valley (Ollantaytambo)",cc:"PE",from:"2027-01-05",to:"2027-01-07",short:"Sacred V.",
   days:{"2027-01-05":"Arrive by train from Machu Picchu. Easy dinner.","2027-01-06":"Unplanned: sleep in, or via ferrata + zip lines at Pachar in the morning. Afternoon: Bajada de Reyes dancing in the main square.","2027-01-07":"Taxi to Cusco airport (~1.5–2 h) via Chinchero: 45-min stop at the weaving centre if time allows. Fly to Lima, bus to Paracas (~3.5 h)."},
@@ -119,7 +119,7 @@ const WARNS=[
  {id:"w-ins",sev:"med",by:"2026-11-19",t:"Check insurance cover",d:"Trekking up to 5,000 m, mountain biking and trail racing."},
  {id:"w-cash",sev:"low",by:"2026-11-19",t:"Bring clean USD notes",d:"Argentine exchange shops refuse marked or torn notes."},
  {id:"w-food",sev:"low",by:"2026-12-25",t:"No fresh food across the Chile border",d:"Chile's customs bans fresh fruit, veg and meat; eat it before crossing."},
- {id:"w-salkantay",sev:"high",by:"2026-11-15",t:"Book the Salkantay trek (2–5 Jan)",d:"Through an agency, including Machu Picchu entry for 5 Jan and the train to Ollantaytambo. New Year week sells out."},
+ {id:"w-salkantay",sev:"high",by:"2026-12-26",t:"Salkantay (2–5 Jan): buy Machu Picchu tickets, then lodges",d:"Machu Picchu entry for 5 Jan at tuboleto.cultura.pe, train to Ollantaytambo, Soraypampa lodge. The trail reopened on 22 Dec after landslides: recheck on 1 Jan."},
  {id:"w-sv",sev:"low",by:"2026-12-20",t:"Book the first night in Ollantaytambo (5 Jan)",d:"Only the first night; book the rest there as you go."},
  {id:"w-paracas",sev:"low",by:"2026-12-31",t:"Book Paracas (7–9 Jan)",d:"Two nights near the bay, the Lima → Paracas bus on 7 Jan and back on 9 Jan."},
  {id:"w-rain",sev:"low",by:"2026-12-31",t:"Rainy season in Cusco",d:"Clear mornings, afternoon storms; expect mud and possibly snow on the Salkantay pass. Pack full rain gear."}
@@ -298,7 +298,7 @@ const CASH={
  aqp:{k:"stock",t:"Plenty of ATMs. Withdraw soles for the Colca valley: the Colca tourist ticket and small things in Chivay are cash, and Chivay has few ATMs."},
  colca:{k:"some",t:"Pay the Colca tourist ticket and village extras in cash soles."},
  aqp2:{k:"card",t:"Cards and ATMs fine."},
- cus:{k:"stock",t:"Withdraw soles for the Salkantay trek: tips for guide, cook and muleteers, snacks and drinks on the way, and anything left to pay on Machu Picchu day."},
+ cus:{k:"stock",t:"Withdraw soles for the Salkantay trek: lodges, meals, transport, the entrance fee and snacks on the way (tips too if you take a guide)."},
  sal:{k:"stock",t:"No ATMs until Aguas Calientes. Carry cash soles for tips and extras."},
  sv:{k:"card",t:"Ollantaytambo has ATMs; cards in most restaurants."},
  par:{k:"card",t:"Cards fine in most places; small cash for the Ballestas port fee and tips."},
@@ -474,49 +474,52 @@ const BTREK={id:"bari",title:"Bariloche hut-to-hut",place:"Nahuel Huapi National
  src:"Distances and times: Club Andino Bariloche / Parque Nacional Nahuel Huapi and trekking guides; sources vary (Frey–Jakob 9–9.3 km, 8–10 h). '~' marks estimates."
 };
 
-const STREK={id:"sal",title:"Salkantay trek",place:"Cusco region, Peru (guided)",cc:"PE",
+const STREK={id:"sal",title:"Salkantay trek",place:"Cusco region, Peru (light, lodge to lodge, or guided)",cc:"PE",
  dates:["2027-01-02","2027-01-05"],dir:"Challacancha → Soraypampa (Humantay Lake) → Salkantay pass → Chaullay → La Playa → Aguas Calientes → Machu Picchu",
- stats:[["~60 km","walking"],["4,630 m","high point (Salkantay pass)"],["4 days","3 nights"],["+1,650 / −3,400 m","climb / descent"]],
+ stats:[["~60 km","walking"],["4,630 m","high point (Salkantay pass)"],["4 days","3 nights"],["~+2,000 / −3,600 m","climb / descent (estimate, rechecked 24 Dec)"]],
  nights:[
-  {d:"2027-01-02",site:"Soraypampa camp (~3,900 m)",op:"Your agency",as:"Through the agency (still to book)",paid:"—",meals:"Included (cook team)",facts:"Many agencies use glass-roofed 'sky domes' here. Cold at night (around 0 °C)."},
-  {d:"2027-01-03",site:"Chaullay / Collpapampa (~2,900 m)",op:"Your agency",as:"Through the agency",paid:"—",meals:"Included",facts:"Much warmer: you're entering the cloud forest."},
-  {d:"2027-01-04",site:"Aguas Calientes hotel (2,040 m)",op:"Your agency",as:"Through the agency",paid:"—",meals:"Dinner usually included",facts:"Hot springs in town; early night before Machu Picchu."}
+  {d:"2027-01-02",site:"Soraypampa lodge (~3,900 m)",op:"e.g. Tio Nacho or Cabañas Andinas Mama Andrea",as:"Twin room (still to book: fewest beds of the route)",paid:"—",meals:"Dinner + breakfast included (S/70–80 pp)",facts:"Blankets provided. Cold at night (around 0 °C); hot shower may cost extra or be missing."},
+  {d:"2027-01-03",site:"Chaullay / Collpapampa lodge (~2,900 m)",op:"e.g. Hospedaje El Molle-Capulichayoc",as:"Double room (book ahead or walk in)",paid:"—",meals:"Dinner + breakfast included (S/50–80 pp)",facts:"Hot shower and wifi at some lodges. Much warmer: you're entering the cloud forest."},
+  {d:"2027-01-04",site:"Aguas Calientes hotel (2,040 m)",op:"Hotel or hostel",as:"Still to book",paid:"—",meals:"Restaurants in town",facts:"Hot springs in town; early night before Machu Picchu."}
  ],
  before:[
-  "Book the 4-day Salkantay through an agency, with Machu Picchu entry (5 Jan) and the train to Ollantaytambo",
-  "Ask: group size, mule weight allowance (usually 5–7 kg pp), sleeping bag rental, fish/vegetarian meals",
-  "Acclimatisation: you arrive in Cusco on 31 Dec; 2 nights at 3,400 m before a 4,630 m pass. Take it slow, drink a lot, decide on acetazolamide",
-  "Soles in cash for tips (guide, cook, muleteers), snacks and Aguas Calientes",
-  "Rainy season: full rain gear, pack cover, dry bags; mud and possibly snow on the pass",
-  "Passport (needed for the Machu Picchu ticket and the train)",
+  "Buy the Machu Picchu ticket for 5 Jan first (tuboleto.cultura.pe; January 2027 has been on sale since 15 Dec), then the train to Ollantaytambo",
+  "Reserve the Soraypampa lodge for 2 Jan, then Chaullay/Collpapampa and Aguas Calientes",
+  "No guide or trek permit required; local entrance fee ~S/20 pp in cash. In the rainy season consider a guide for the pass day",
+  "Go / no-go on 1 Jan: is the Mollepata–Soraypampa road open (closed 7–21 Dec by landslides), was there heavy rain in the last 2–3 days, and can you walk Hidroeléctrica → Aguas Calientes? Fallback: train from Ollantaytambo",
+  "Poles: rent or buy a pair each in Cusco (yours broke at Frey)",
+  "Light pack, ~5–6 kg: no tent, mat, stove or sleeping bag (lodges give blankets; a liner is nice). Leave the big bags at the Cusco hotel",
+  "Pack: rain jacket + trousers, pack cover, warm layer, hat, gloves, headlamp, 2 L water, snacks, first aid, blister kit, power bank, passport, offline map",
+  "Soles in cash for lodges, transport, meals and snacks",
+  "Acclimatisation: 2 nights in Cusco (3,400 m) before a 3,900 m night and a 4,630 m pass. Take it slow; decide on acetazolamide",
   "Insect repellent for day 3 (sandflies in the cloud forest)"
  ],
  days:[
-  {n:1,d:"2027-01-02",t:"Humantay Lake",sub:"Cusco → Mollepata → Challacancha → Soraypampa, side trip to Humantay Lake",km:"12",up:"+670 m",down:"",time:"5–6 h",est:"~5–6 h (altitude)",pack:"Daypack (mules carry the rest)",level:"Moderate (altitude)",
+  {n:1,d:"2027-01-02",t:"Humantay Lake",sub:"Cusco → Mollepata → Challacancha → Soraypampa, side trip to Humantay Lake",km:"12",up:"+670 m",down:"−550 m",time:"5–6 h",est:"~5–6 h (altitude)",pack:"Light pack (~5–6 kg)",level:"Moderate (altitude)",
    legs:[
     ["04:30","Pickup in Cusco, drive to Mollepata (breakfast) and Challacancha (3,350 m)","","","3 h","Sleep in the van."],
     ["08:30","Challacancha → Soraypampa (3,900 m)","7 km","+550 m","3 h","Gentle climb on an old canal path."],
-    ["12:00","Lunch at camp","","","1 h",""],
+    ["12:00","Lunch at the lodge","","","1 h",""],
     ["13:00","Soraypampa → Humantay Lake (4,200 m) and back","3–5 km","+300 m","2.5–3 h","Short but steep at altitude: go slowly. Turquoise lake under the Humantay glacier."],
-    ["17:00","Camp, tea, dinner","","","","Early night: tomorrow is the big day."]
+    ["17:00","Lodge, tea, dinner","","","","Early night: tomorrow is the big day."]
    ],
    tips:["Your formula gives ~4 h 45; add ~25% for altitude.","Walk slow enough to talk; that's the best altitude rule."]},
-  {n:2,d:"2027-01-03",t:"Salkantay pass",sub:"Soraypampa → Salkantay pass (4,630 m) → Huayracmachay → Chaullay",km:"22–23.5",up:"+730 m",down:"−1,730 m",time:"8–10 h",est:"9–10 h",pack:"Daypack",level:"Hard (altitude + long descent)",
+  {n:2,d:"2027-01-03",t:"Salkantay pass",sub:"Soraypampa → Salkantay pass (4,630 m) → Huayracmachay → Chaullay",km:"22–23.5",up:"+810 m",down:"−1,810 m",time:"8–11 h",est:"9–10 h",pack:"Light pack (~5–6 kg)",level:"Hard (altitude + long descent)",
    legs:[
-    ["05:00","Wake-up tea, breakfast","","","",""],
+    ["05:00","Breakfast at the lodge (ask for it the evening before)","","","",""],
     ["06:00","Soraypampa → Salkantay pass (4,630 m)","~7 km","+730 m","3–4 h","Switchbacks ('Siete Culebras') next to the Salkantay glacier. Possible snow."],
     ["10:00","Pass: photos, offering to the apu","","","30 min","Cold and windy: all layers."],
-    ["10:30","Pass → Huayracmachay (lunch, 3,850 m)","~7 km","−780 m","2 h","Rocky and steep."],
+    ["10:30","Pass → Huayracmachay (lunch, 3,850 m)","~7 km","−780 m","2 h","STEEPEST PART OF THE TREK: loose, rocky ground just below the pass, slippery when wet. No reliable maximum gradient found. Short steps, space between you, light weight on the poles."],
     ["13:30","Huayracmachay → Chaullay / Collpapampa (2,900 m)","~8 km","−950 m","3 h","Into the cloud forest: orchids, waterfalls, warmer."],
-    ["17:00","Camp","","","","Hot shower at some camps."]
+    ["17:00","Lodge","","","","Hot shower at some lodges."]
    ],
-   tips:["The descent is long: poles and good knees.","Headache, nausea or confusion at the pass: go down, tell the guide."]},
-  {n:3,d:"2027-01-04",t:"Cloud forest to Aguas Calientes",sub:"Chaullay → La Playa → (van) Santa Teresa → Hidroeléctrica → walk the railway to Aguas Calientes",km:"~16 + 10",up:"+~250 m",down:"−1,000 m",time:"6–8 h walking",est:"~7 h",pack:"Daypack",level:"Easy–moderate",
+   tips:["1,810 m down in one day, after the pass. Be over the pass by ~10:30: afternoon storms.","Heavy rain or thunder in the morning: don't start up the pass.","Headache, nausea or confusion at the pass: go down, don't wait."]},
+  {n:3,d:"2027-01-04",t:"Cloud forest to Aguas Calientes",sub:"Chaullay → La Playa → (van) Santa Teresa → Hidroeléctrica → walk the railway to Aguas Calientes",km:"~16 + 10",up:"+~250 m",down:"−1,000 m",time:"6–8 h walking",est:"~7 h",pack:"Light pack (~5–6 kg)",level:"Easy–moderate",
    legs:[
-    ["06:30","Chaullay → La Playa (2,100 m)","~16 km","small ups and downs","5 h","Along the Santa Teresa river, coffee and banana farms; coffee tasting stop."],
-    ["12:00","Lunch, van to Santa Teresa / Hidroeléctrica","","","1–1.5 h","Optional: Cocalmayo hot springs if the group stops there."],
-    ["14:00","Hidroeléctrica → Aguas Calientes along the railway","10 km","+150 m","2.5–3 h","Flat, first glimpses of Machu Picchu above you. Or take the train (extra cost)."],
-    ["17:30","Aguas Calientes hotel","","","","Dinner, briefing for Machu Picchu, early night."]
+    ["06:30","Chaullay → La Playa (2,100 m)","~16 km","small ups and downs","5 h","Along the Santa Teresa river. One landslide detour with a bridge crossing; the second part is a dusty road where you can catch a passing van."],
+    ["12:00","Lunch, van to Santa Teresa / Hidroeléctrica","","","1–1.5 h","Skip the Llactapata variant: its descent to Hidroeléctrica (~5 km) is steep and loose, and one hiker reported falling twice."],
+    ["14:00","Hidroeléctrica → Aguas Calientes along the railway","10 km","+150 m","2.5–3 h","Flat. Walk beside the rails, never on them. Rockfall zone at km 111+800 (Puente Ruinas): don't stop there, don't walk in heavy rain or in the dark. Train suspended since 8 Dec."],
+    ["17:30","Aguas Calientes hotel","","","","Dinner, early night."]
    ],
    tips:["Your formula: ~7 h of walking for ~26 km (mostly downhill/flat).","Sandflies: long sleeves or repellent."]},
   {n:4,d:"2027-01-05",t:"Machu Picchu",sub:"Aguas Calientes → Machu Picchu → train to Ollantaytambo",km:"4–13",up:"+400–1,050 m",down:"",time:"4–8 h",est:"depends on add-ons",pack:"Daypack",level:"Easy–moderate",
@@ -530,7 +533,7 @@ const STREK={id:"sal",title:"Salkantay trek",place:"Cusco region, Peru (guided)"
    tips:["Bring your passport and the ticket; no large backpacks or poles inside.","Rain is likely in the afternoon: do the add-on hike in the morning."]}
  ],
  rules:["Machu Picchu: fixed entry time and circuit; passport required.","Don't leave rubbish; carry a small bag for it.","Altitude: ascend slowly, drink 3–4 L a day, no alcohol on NYE + the 1st if you can help it."],
- src:"Distances and altitudes vary by agency (4-day Salkantay ~52–61 km). Standard figures from agency itineraries and trek guides; '~' marks estimates."
+ src:"Distances and altitudes vary by agency (4-day Salkantay ~52–61 km). Rechecked 24 Dec 2026 against natgoeshiking.com, traintomountain.com and salastravelperu.com; steepest gradients could not be confirmed; '~' marks estimates."
 };
 const TREKS=[WTREK,BTREK,STREK];
 
@@ -556,7 +559,7 @@ const ULFOOD={
    ["Maní tostado, almendras, nueces (nuts by weight at a dietética) ~6","Chocolate semi-amargo / 70% (Águila, Cofler, Rapanui in Bariloche) ~5.3","Mantequilla de maní (Maní King) ~6","Aceite de oliva in a small bottle ~8.8","Salamín picado grueso, queso reggianito / sardo (keep cold-ish, eat first) ~4","Alfajores (Havanna, Jorgito, Guaymallén) ~4.4","Leche en polvo entera ~5","Polenta instantánea (Presto Pronta), puré instantáneo (Maggi/Knorr), cuscús ~3.6 → add oil","Galletitas (Criollitas, Express) ~4.3; papas fritas ~5.5","Fish: atún / caballa / sardinas en aceite (cans or pouches) for protein"]],
   ["🇧🇴 Bolivia (Uyuni jeep tour)","Markets in Tupiza / Uyuni",
    ["Maní (often sold roasted in bags) ~6","Chocolate Para Ti ~5","Quinoa pops (light but low density ~3.8)","Galletas and chifles (plantain chips) ~5"]],
-  ["🇵🇪 Peru (Salkantay is catered: snacks only)","Cusco: San Pedro market, Mercado San Blas, supermarkets (Orión, Mass)",
+  ["🇵🇪 Peru (Salkantay: lodges cook, bring snacks only)","Cusco: San Pedro market, Mercado San Blas, supermarkets (Orión, Mass)",
    ["Pecanas (from Ica) ~6.9, maní ~6, almendras","Chocolate Sublime / Cusco craft chocolate (70%) ~5.3","Cancha serrana (toasted corn) ~4.3, habas tostadas ~4","Chifles (plantain chips) ~5","Aguaymanto / mango deshidratado ~3.3","Fish: atún en aceite (Florida) for the bus days"]]
  ],
  bari:{t:"Shopping list for 2: Frey → Jakob → Colonia Suiza (9–11 Dec: 2 breakfasts, 3 trail lunches, 2 dinners, snacks; no cow milk)",
