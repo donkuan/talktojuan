@@ -58,11 +58,14 @@ const STOPS=[
  {id:"bus",name:"Night bus to Arica",cc:"CL",from:"2026-12-28",to:"2026-12-29",short:"Bus",
   days:{"2026-12-28":"Evening night bus San Pedro → Arica (~9–10 h, ~CLP 23,000–27,000 pp). Very few departures a day: check the exact time on your ticket."},
   acts:[["Shared taxi Arica → Tacna","transport"]]},
- {id:"aqp",name:"Arequipa",cc:"PE",from:"2026-12-29",to:"2026-12-31",short:"Arequipa",
-  days:{"2026-12-29":"Arica → Tacna (border) → Arequipa (~6 h by bus from Tacna). Easy evening.","2026-12-30":"City day: Santa Catalina, picantería lunch, Yanahuara, salsa in the evening. Or a full-day Colca / Cruz del Cóndor tour (pickup ~03:00, a hard day after a night bus).","2026-12-31":"Fly Arequipa → Cusco."},
-  acts:[["Santa Catalina monastery","city"],["Picantería lunch: rocoto relleno, chupe de camarones","food"],["Yanahuara viewpoint with Misti behind","easy"],["San Camilo market + queso helado","food"],["Full-day Colca tour: Cruz del Cóndor (optional, very early start)","tour"],["Wed 30 Dec salsa: Salsa en la Plaza at Barranco Bar (from 21:00), or free outdoor salsa at Plaza España (19:30)","dance"],["Half-day rock climbing in the Chilina valley","climb"]]},
+ {id:"aqp",name:"Arequipa",cc:"PE",from:"2026-12-29",to:"2026-12-30",short:"Arequipa",
+  days:{"2026-12-29":"Arica → Tacna (border) → Arequipa (~6 h by bus from Tacna). Easy evening.","2026-12-30":"City day: walking tour or Santa Catalina, picantería lunch, Yanahuara. Before 15:00 check that the road is open, then night bus to Cusco (19:00–22:30)."},
+  acts:[["Santa Catalina monastery","city"],["Picantería lunch: rocoto relleno, chupe de camarones","food"],["Yanahuara viewpoint with Misti behind","easy"],["San Camilo market + queso helado","food"],["Wed 30 Dec: free outdoor salsa at Plaza España (19:30), only if your bus leaves late or you fly on the 31st","dance"]]},
+ {id:"nb3",name:"Night bus to Cusco",cc:"PE",from:"2026-12-30",to:"2026-12-31",short:"Bus",
+  days:{"2026-12-30":"Night bus Arequipa → Cusco with Cruz del Sur (10–11 h, from S/90 pp). Road open and tickets on sale on 26 Dec; the closed section is Arequipa → Lima. Backup: fly Arequipa → Cusco on 31 Dec if it rains hard or the road closes."},
+  acts:[["Sleep","easy"]]},
  {id:"cus",name:"Cusco",cc:"PE",from:"2026-12-31",to:"2027-01-02",short:"Cusco",
-  days:{"2026-12-31":"New Year's Eve: rest, then Plaza de Armas at midnight (wear yellow). Keep the drinks light at 3,400 m.","2027-01-01":"Rest day before the trek: San Pedro market, San Blas, gentle walk up to Sacsayhuamán. Trek briefing, pack the duffel."},
+  days:{"2026-12-31":"Arrive ~06:00–08:00, drop bags, nap. New Year's Eve: rest, then Plaza de Armas at midnight (wear yellow). Keep the drinks light at 3,400 m.","2027-01-01":"Rest day before the trek: San Pedro market, San Blas, gentle walk up to Sacsayhuamán. Trek briefing, pack the duffel."},
   acts:[["Sacsayhuamán on foot","easy"],["San Pedro market","food"],["San Blas neighbourhood","city"],["Folk dance show at Centro Qosqo de Arte Nativo (evenings, Av. El Sol; included in the boleto turístico)","culture"],["Plaza de Armas at midnight on NYE","night"],["Free salsa lessons ~21:00–23:00 at Mythology, Inka Team or Anka (keep it light before the trek)","dance"]]},
  {id:"sal",name:"Salkantay trek",cc:"PE",from:"2027-01-02",to:"2027-01-05",short:"Salkantay",
   days:{"2027-01-02":"Trek day 1: early pickup to Soraypampa, side hike to Humantay Lake (~4,200 m). Lodge at Soraypampa, ~3,900 m.","2027-01-03":"Trek day 2: over Salkantay pass (~4,600 m) beside the glacier, long descent.","2027-01-04":"Trek day 3: down into cloud forest, coffee farms; on to Aguas Calientes.","2027-01-05":"Machu Picchu at sunrise, then train to Ollantaytambo."},
@@ -95,7 +98,7 @@ const PACK=[
 
 const WARNS=[
  {id:"w-frey",sev:"high",by:"2026-11-15",t:"Book Refugio Frey (9 Dec) and Refugio Jakob (10 Dec)",d:"Overnight stays need a confirmed reservation before you set out; summer beds go fast (Club Andino Bariloche). Also fill in the free, mandatory trekking registration of Nahuel Huapi National Park, and consider a guide for the Frey → Jakob section."},
- {id:"w-flights-dec2",sev:"high",by:"2026-12-20",t:"Book the Peru flights (night bus Córdoba → Jujuy is done)",d:"Bariloche → Córdoba is booked (Wed 16 Dec, 13:45). Night bus Córdoba → Jujuy on the 17th is sorted. Still to book: Arequipa → Cusco (31 Dec) and Cusco → Lima (7 Jan)."},
+ {id:"w-flights-dec2",sev:"high",by:"2026-12-28",t:"Book the night bus Arequipa → Cusco (30 Dec) and the flight Cusco → Lima (7 Jan)",d:"Cruz del Sur, 19:00–22:30. Check roads on 28 and 30 Dec (Sutran alert map; Cruz del Sur). Backup: direct flight Arequipa → Cusco on 31 Dec. Do not plan any bus between Arequipa and Lima: the Panamericana Sur is closed between Atico and Ocoña."},
  {id:"w-cusco-nye",sev:"high",by:"2026-11-15",t:"Book Cusco for New Year's Eve",d:"Prices climb and central rooms go first."},
  {id:"w-tasting",sev:"med",by:"2026-11-20",t:"Reserve a Lima tasting menu",d:"Central, Maido and Kjolle fill months ahead."},
  {id:"w-wayra",sev:"med",by:"2026-11-30",t:"Enter Desafío Wayra (Sun 13 Dec)",d:"8K, 15K or 25K. Entries close 10 Dec on ticketsati.com/event/desafio_wayra. Mandatory kit is in the packing list."},
@@ -154,7 +157,6 @@ const PLACES=[
  {id:"spa",n:"San Pedro de Atacama",lon:-68.2,lat:-22.91,stops:["spa"],lab:"r",major:1},
  {id:"ari",n:"Arica",lon:-70.3,lat:-18.48,stops:["bus"],lab:"l"},
  {id:"aqp",n:"Arequipa",lon:-71.54,lat:-16.4,stops:["aqp"],lab:"r",major:1},
- {id:"col",n:"Colca valley (optional day tour)",lon:-71.6,lat:-15.64,stops:["aqp"],lab:"r"},
  {id:"cus",n:"Cusco",lon:-71.97,lat:-13.53,stops:["cus"],lab:"r",major:1},
  {id:"sal",n:"Salkantay + Machu Picchu",lon:-72.55,lat:-13.25,stops:["sal"],lab:"l"},
  {id:"sv",n:"Ollantaytambo",lon:-72.26,lat:-13.05,stops:["sv"],lab:"r"},
@@ -162,7 +164,7 @@ const PLACES=[
  {id:"lim",n:"Lima",lon:-77.04,lat:-12.05,stops:["lim"],lab:"l",major:1}
 ];
 const WAY={juj:[-65.30,-24.19],mleon:[-68.9,-50.34],calama:[-68.93,-22.46],cal:[-72.27,-50.34]};
-const SEGS=[["ba","cal","flight"],["cal","pn","road"],["pn","w","foot"],["w","pn","road"],["pn","cal","road"],["cal","cha","road"],["cha","cal","road"],["cal","mleon","road"],["mleon","cal","road"],["cal","bar","road"],["bar","bol","road"],["bol","bar","road"],["bar","cor","flight"],["cor","juj","road"],["juj","til","road"],["til","tup","road"],["tup","uyu","road"],["uyu","jeep","road"],["jeep","spa","road"],["spa","ari","road"],["ari","aqp","road"],["aqp","col","road"],["col","aqp","road"],["aqp","cus","flight"],["cus","sal","foot"],["sal","sv","foot"],["sv","cus","road"],["cus","lim","flight"],["lim","par","road"],["par","lim","road"]];
+const SEGS=[["ba","cal","flight"],["cal","pn","road"],["pn","w","foot"],["w","pn","road"],["pn","cal","road"],["cal","cha","road"],["cha","cal","road"],["cal","mleon","road"],["mleon","cal","road"],["cal","bar","road"],["bar","bol","road"],["bol","bar","road"],["bar","cor","flight"],["cor","juj","road"],["juj","til","road"],["til","tup","road"],["tup","uyu","road"],["uyu","jeep","road"],["jeep","spa","road"],["spa","ari","road"],["ari","aqp","road"],["aqp","cus","road"],["cus","sal","foot"],["sal","sv","foot"],["sv","cus","road"],["cus","lim","flight"],["lim","par","road"],["par","lim","road"]];
 const VIEWS={all:[-82,-54,-56,-10],south:[-76.5,-56,-56,-32],north:[-79.5,-61.5,-25.2,-11]};
 
 /* About each place: short history, most popular visits, local food and drink.
@@ -287,7 +289,8 @@ const CASH={
  jeep:{k:"stock",t:"No ATMs or cards for 3 days. Cash bolivianos for park fees, toilets, water and snacks."},
  spa:{k:"stock",t:"The hostel is cash only (US$90, ~CLP 92,000). BancoEstado is the cheapest ATM (~CLP 6,500 fee, max 400,000); ATMs can run empty at weekends. Most restaurants and tours take cards. Keep ~CLP 15,000 for Arica → Tacna."},
  bus:{k:"some",t:"Change leftover Chilean pesos into soles at exchange offices in the Arica bus terminal or in Tacna."},
- aqp:{k:"some",t:"Cards and ATMs fine. Withdraw some soles for small things; a Colca tour also needs cash for the tourist ticket."},
+ aqp:{k:"some",t:"Cards and ATMs fine. Withdraw some soles for small things."},
+ nb3:{k:"card",t:"Buy the ticket online or at the terminal by card. Snacks and the terminal fee in soles."},
  colca:{k:"some",t:"Pay the Colca tourist ticket and village extras in cash soles."},
  aqp2:{k:"card",t:"Cards and ATMs fine."},
  cus:{k:"stock",t:"Withdraw soles for the Salkantay trek: lodges, meals, transport, the entrance fee and snacks on the way (tips too if you take a guide)."},
