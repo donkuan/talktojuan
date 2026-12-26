@@ -208,13 +208,13 @@ function renderStops(){
 
 
 /* ---------- W trek ---------- */
-const TREK_OF={w:"w",bar1:"bari",sal:"sal"};
+const TREK_OF={w:"w",bar1:"bari"};
 function renderW(){
   const v=$("#wtrek");v.innerHTML="";
   if(!S.trek){const up=TREKS.find(t=>t.dates[1]>=today);S.trek=(up||TREKS[0]).id}
   const sec=(t,...k)=>el("section",{class:"wsec"},el("h3",{class:"wh",text:t}),...k);
   // header + pace
-  v.append(el("div",{class:"whero"},el("div",{class:"eyebrow",text:"W trek · Bariloche hut-to-hut · Salkantay"}),el("h2",{text:"Multi-day treks"})));
+  v.append(el("div",{class:"whero"},el("div",{class:"eyebrow",text:"W trek · Bariloche hut-to-hut"}),el("h2",{text:"Multi-day treks"})));
   v.append(fold("tr:pace",false,"wsec pacecard",[el("span",{class:"wh",text:"⏱ Your hiking pace (from Strava)"})],[
     el("div",{class:"wlegs"},el("div",{class:"wlh pace"},...["Hike","Section","km","Climb","Moving","Elapsed","Official"].map(t=>el("span",{text:t}))),
       ...PACE.days.map(r=>el("div",{class:"wl pace"},el("span",{class:"wt",text:r[0]}),el("span",{class:"wleg"},el("b",{text:r[1]})),

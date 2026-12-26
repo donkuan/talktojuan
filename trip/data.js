@@ -58,21 +58,24 @@ const STOPS=[
  {id:"bus",name:"Night bus to Arica",cc:"CL",from:"2026-12-28",to:"2026-12-29",short:"Bus",
   days:{"2026-12-28":"Evening night bus San Pedro → Arica (~9–10 h, ~CLP 23,000–27,000 pp). Very few departures a day: check the exact time on your ticket."},
   acts:[["Shared taxi Arica → Tacna","transport"]]},
- {id:"nb3",name:"Night bus to Cusco",cc:"PE",from:"2026-12-29",to:"2026-12-30",short:"Bus",
-  days:{"2026-12-29":"Arica → Tacna (border, 1.5–3 h). Rest, lunch and soles in Tacna, then the direct night bus Tacna → Cusco (~19:30–20:00, ~15 h, S/100–250 pp). Alternative: Tacna → Arequipa (~7 h), then the 21:00–22:30 night bus to Cusco. Ask about road closures at the terminal first."},
-  acts:[["Ceviche lunch in Tacna","food"],["Sleep","easy"]]},
- {id:"cus",name:"Cusco",cc:"PE",from:"2026-12-30",to:"2027-01-02",short:"Cusco",
-  days:{"2026-12-30":"Arrive in the morning (3,400 m), drop bags, nap, slow walk in San Blas.","2026-12-31":"New Year's Eve: free walking tour in the morning, rest, then Plaza de Armas at midnight (wear yellow). Keep the drinks light at 3,400 m.","2027-01-01":"Rest day before the trek: San Pedro market, San Blas, gentle walk up to Sacsayhuamán. Trek briefing, pack the duffel."},
-  acts:[["Sacsayhuamán on foot","easy"],["San Pedro market","food"],["San Blas neighbourhood","city"],["Folk dance show at Centro Qosqo de Arte Nativo (evenings, Av. El Sol; included in the boleto turístico)","culture"],["Plaza de Armas at midnight on NYE","night"],["Free salsa lessons ~21:00–23:00 at Mythology, Inka Team or Anka (keep it light before the trek)","dance"]]},
- {id:"sal",name:"Salkantay trek",cc:"PE",from:"2027-01-02",to:"2027-01-05",short:"Salkantay",
-  days:{"2027-01-02":"Trek day 1: early pickup to Soraypampa, side hike to Humantay Lake (~4,200 m). Lodge at Soraypampa, ~3,900 m.","2027-01-03":"Trek day 2: over Salkantay pass (~4,600 m) beside the glacier, long descent.","2027-01-04":"Trek day 3: down into cloud forest, coffee farms; on to Aguas Calientes.","2027-01-05":"Machu Picchu at sunrise, then train to Ollantaytambo."},
-  acts:[["Humantay Lake","hike"],["Salkantay pass at sunrise","hike"],["Machu Picchu: Huayna Picchu or Machu Picchu Mountain add-on","hike"],["Hot springs in Aguas Calientes","easy"]]},
- {id:"sv",name:"Sacred Valley (Ollantaytambo)",cc:"PE",from:"2027-01-05",to:"2027-01-07",short:"Sacred V.",
-  days:{"2027-01-05":"Arrive by train from Machu Picchu. Easy dinner.","2027-01-06":"Unplanned: sleep in, or via ferrata + zip lines at Pachar in the morning. Afternoon: Bajada de Reyes dancing in the main square.","2027-01-07":"Taxi to Cusco airport (~1.5–2 h) via Chinchero: 45-min stop at the weaving centre if time allows. Fly to Arequipa (~1 h)."},
+ {id:"aqp",name:"Arequipa",cc:"PE",from:"2026-12-29",to:"2027-01-02",short:"Arequipa",
+  days:{"2026-12-29":"Arica → Tacna (border, 1.5–3 h) → day bus to Arequipa (~7 h). Early night.","2026-12-30":"Walking tour in the morning, picantería lunch, Yanahuara viewpoint at sunset. Free outdoor salsa at Plaza España (19:30).","2026-12-31":"Santa Catalina and the Inca ice mummies (Santuarios Andinos museum). New Year's Eve on the Plaza de Armas: yellow clothes, twelve grapes.","2027-01-01":"Slow public holiday: brunch, laundry, San Lázaro. Many places closed; buy the bus ticket to Chivay a day before."},
+  acts:[["Santa Catalina monastery","city"],["Santuarios Andinos museum: Inca ice mummies","culture"],["Picantería lunch: rocoto relleno, chupe de camarones","food"],["Yanahuara viewpoint with Misti behind","easy"],["San Camilo market + queso helado","food"],["New Year's Eve on the Plaza de Armas","night"],["Trail run or bike towards the Chilina valley","run"]]},
+ {id:"colca",name:"Colca valley homestay",cc:"PE",from:"2027-01-02",to:"2027-01-04",short:"Colca",
+  days:{"2027-01-02":"Morning bus Arequipa → Chivay (3–4 h, over a pass of ~4,900 m), then Coporaque or Yanque. Homestay (casa vivencial), hot springs.","2027-01-03":"Cruz del Cóndor early (best 8:00–10:00; fewer condors in the rainy season). Afternoon or full day on foot: Yanque → Uyo Uyo ruins → Coporaque. Start early: rain usually comes in the afternoon.","2027-01-04":"Morning walk or hot springs, midday bus back to Arequipa. Sleep there."},
+  acts:[["Homestay with a family in Coporaque or Yanque","culture"],["Yanque → Uyo Uyo → Coporaque day hike","hike"],["Cruz del Cóndor at 8–10 am","easy"],["Hot springs (La Calera / Yanque)","easy"],["Bike the Colca valley villages","bike"]]},
+ {id:"aqp2",name:"Arequipa",cc:"PE",from:"2027-01-04",to:"2027-01-05",short:"Arequipa",
+  days:{"2027-01-04":"Back from Colca in the late afternoon, dinner.","2027-01-05":"Morning flight Arequipa → Cusco, then straight to Ollantaytambo (~2 h by van)."},
+  acts:[["Last picantería dinner","food"]]},
+ {id:"sv",name:"Sacred Valley (Ollantaytambo)",cc:"PE",from:"2027-01-05",to:"2027-01-06",short:"Sacred V.",
+  days:{"2027-01-05":"Arrive in the afternoon (2,800 m). Bajada de Reyes: the Niño Jesús is carried into town.","2027-01-06":"Pinkuylluna or Pumamarca ruins walk in the morning, Bajada de Reyes dancing in the main square, evening train to Aguas Calientes."},
   acts:[["Via ferrata + zip lines at Pachar, 8 km from Ollantaytambo (no experience needed; 6 Jan morning)","climb"],["Bajada de Reyes street dancing in Ollantaytambo (6 Jan afternoon)","dance"],["Pinkuylluna ruins above town","hike"],["Pumamarca ruins walk","hike"],["Bike Maras, Moray and the Salineras","bike"],["Huchuy Qosqo trail","hike"],["Pisac market and ruins","city"],["Café afternoon in Urubamba","food"],["Chinchero weaving centre (CTTC): natural dyes, backstrap looms","culture"]]},
- {id:"aqp",name:"Arequipa",cc:"PE",from:"2027-01-07",to:"2027-01-09",short:"Arequipa",
-  days:{"2027-01-07":"Fly in from Cusco (~1 h). Easy afternoon: Plaza de Armas, Yanahuara viewpoint at sunset.","2027-01-08":"Walking tour, Santa Catalina, picantería lunch, Santuarios Andinos museum (Inca ice mummies). Or a full-day Colca / Cruz del Cóndor tour (pickup ~03:00).","2027-01-09":"Morning: San Camilo market, queso helado. Afternoon or evening flight to Lima (never the bus: the Panamericana Sur is closed)."},
-  acts:[["Santa Catalina monastery","city"],["Santuarios Andinos museum: Inca ice mummies","culture"],["Picantería lunch: rocoto relleno, chupe de camarones","food"],["Yanahuara viewpoint with Misti behind","easy"],["San Camilo market + queso helado","food"],["Full-day Colca tour: Cruz del Cóndor (optional, very early start)","tour"]]},
+ {id:"mp",name:"Machu Picchu",cc:"PE",from:"2027-01-06",to:"2027-01-07",short:"Machu P.",
+  days:{"2027-01-06":"Evening train Ollantaytambo → Aguas Calientes (~1.5–2 h). Early night.","2027-01-07":"Machu Picchu in the morning (fixed entry time and circuit, bring passports). Afternoon train back to Ollantaytambo, van to Cusco."},
+  acts:[["Machu Picchu","culture"],["Huayna Picchu or Machu Picchu Mountain add-on (separate ticket)","hike"],["Hot springs in Aguas Calientes","easy"]]},
+ {id:"cus",name:"Cusco",cc:"PE",from:"2027-01-07",to:"2027-01-09",short:"Cusco",
+  days:{"2027-01-07":"Arrive in the evening (3,400 m).","2027-01-08":"Free walking tour, San Pedro market, San Blas, walk up to Sacsayhuamán. Spare day if anything is delayed.","2027-01-09":"Slow morning, fly to Lima."},
+  acts:[["Sacsayhuamán on foot","easy"],["San Pedro market","food"],["San Blas neighbourhood","city"],["Folk dance show at Centro Qosqo de Arte Nativo (evenings, Av. El Sol; included in the boleto turístico)","culture"],["Free salsa lessons ~21:00–23:00 at Mythology, Inka Team or Anka","dance"]]},
  {id:"lim",name:"Lima",cc:"PE",from:"2027-01-09",to:"2027-01-10",short:"Lima",
   days:{"2027-01-09":"Arrive from Arequipa. Barranco: farewell dinner.","2027-01-10":"Fly home."},
   acts:[["Central, Maido or Kjolle tasting menu","food"],["Malecón walk at sunset","easy"],["Circuito Mágico del Agua fountain shows (daily 15:00–22:00; shows ~19:15, 20:15, 21:10)","culture"],["Barranco bars","night"],["Peña criolla after dinner (Sat): Peña del Carajo or Don Porfirio in Barranco","dance"],["Salsa: La Noche (Barranco) or Son de Cuba (Miraflores)","dance"]]}
@@ -95,8 +98,8 @@ const PACK=[
 
 const WARNS=[
  {id:"w-frey",sev:"high",by:"2026-11-15",t:"Book Refugio Frey (9 Dec) and Refugio Jakob (10 Dec)",d:"Overnight stays need a confirmed reservation before you set out; summer beds go fast (Club Andino Bariloche). Also fill in the free, mandatory trekking registration of Nahuel Huapi National Park, and consider a guide for the Frey → Jakob section."},
- {id:"w-flights-dec2",sev:"high",by:"2026-12-28",t:"Book the flights Cusco → Arequipa (7 Jan) and Arequipa → Lima (9 Jan)",d:"Bring a checked bag into the price. Fly, don't take a bus, from Arequipa to Lima: the Panamericana Sur is closed between Atico and Ocoña (26 Dec)."},
- {id:"w-nb3",sev:"high",by:"2026-12-29",t:"Night bus Tacna → Cusco (Tue 29 Dec)",d:"Buy it online or at the Tacna terminal. A red rain warning covers parts of Tacna, Moquegua and Arequipa until 29 Dec: check the Sutran alert map before buying."},
+ {id:"w-flights-dec2",sev:"high",by:"2026-12-29",t:"Book the flights Arequipa → Cusco (5 Jan, morning) and Cusco → Lima (9 Jan)",d:"Compare prices with a checked bag. Never take a bus to Lima from Arequipa: the Panamericana Sur is closed between Atico and Ocoña (26 Dec)."},
+ {id:"w-tacna",sev:"high",by:"2026-12-29",t:"Check the road Tacna → Arequipa before buying the bus ticket",d:"Red rain warnings for the southern coast at the end of December. Sutran alert map, or ask at the Tacna terminal."},
  {id:"w-cusco-nye",sev:"high",by:"2026-11-15",t:"Book Cusco for New Year's Eve",d:"Prices climb and central rooms go first."},
  {id:"w-tasting",sev:"med",by:"2026-11-20",t:"Reserve a Lima tasting menu",d:"Central, Maido and Kjolle fill months ahead."},
  {id:"w-wayra",sev:"med",by:"2026-11-30",t:"Enter Desafío Wayra (Sun 13 Dec)",d:"8K, 15K or 25K. Entries close 10 Dec on ticketsati.com/event/desafio_wayra. Mandatory kit is in the packing list."},
@@ -109,13 +112,14 @@ const WARNS=[
   {id:"w-chalten-cash",sev:"high",by:"2026-11-30",t:"Get pesos for El Chaltén in El Calafate",d:"On 24 Nov or on the morning of 30 Nov before the Chaltén bus. El Chaltén's few ATMs run dry in season and many places take cash only. Take enough for 4–5 days for both of you."},
  {id:"w-bolivia",sev:"med",by:"2026-12-15",t:"Bolivia: cash and news check",d:"Bring enough cash for Tupiza, Uyuni and the tour: bolivianos for park fees (Bs 150 + 30 + 6 pp, plus ~Bs 350 pp extras) and USD if the operator wants the balance in dollars. Check the news for fuel shortages and road blockades (bloqueos) the week before. Check the entry rules for Dutch passports."},
  {id:"w-buses",sev:"high",by:"2026-12-27",t:"Book the 28 Dec night bus to Arica",d:"Holiday week and very few departures a day; buy online or at the San Pedro terminal."},
- {id:"w-alt",sev:"med",by:"2026-11-19",t:"Altitude plan for Bolivia, Colca and Cusco",d:"The jeep tour sleeps at ~4,300 m and reaches ~4,900 m; decide on acetazolamide; keep New Year's Eve light at 3,400 m; the Salkantay pass is ~4,600 m."},
+ {id:"w-alt",sev:"med",by:"2026-11-19",t:"Altitude plan for Bolivia, Colca and Cusco",d:"The jeep tour sleeps at ~4,300 m and reaches ~4,900 m; decide on acetazolamide; Colca sleeps at ~3,600 m, which prepares you for Cusco."},
  {id:"w-ins",sev:"med",by:"2026-11-19",t:"Check insurance cover",d:"Trekking up to 5,000 m, mountain biking and trail racing."},
  {id:"w-cash",sev:"low",by:"2026-11-19",t:"Bring clean USD notes",d:"Argentine exchange shops refuse marked or torn notes."},
  {id:"w-food",sev:"low",by:"2026-12-25",t:"No fresh food across the Chile border",d:"Chile's customs bans fresh fruit, veg and meat; eat it before crossing."},
- {id:"w-salkantay",sev:"high",by:"2026-12-26",t:"Salkantay (2–5 Jan): buy Machu Picchu tickets, then lodges",d:"Machu Picchu entry for 5 Jan at tuboleto.cultura.pe, train to Ollantaytambo, Soraypampa lodge. The trail reopened on 22 Dec after landslides: recheck on 1 Jan."},
- {id:"w-sv",sev:"low",by:"2026-12-20",t:"Book the first night in Ollantaytambo (5 Jan)",d:"Only the first night; book the rest there as you go."},
- {id:"w-rain",sev:"low",by:"2026-12-31",t:"Rainy season in Cusco",d:"Clear mornings, afternoon storms; expect mud and possibly snow on the Salkantay pass. Pack full rain gear."}
+ {id:"w-mp",sev:"high",by:"2026-12-27",t:"Buy Machu Picchu tickets for Thu 7 Jan, then the trains",d:"tuboleto.cultura.pe. Train Ollantaytambo → Aguas Calientes on 6 Jan (evening) and back on 7 Jan (afternoon). One hotel night in Aguas Calientes."},
+ {id:"w-colca",sev:"med",by:"2026-12-31",t:"Arrange the Colca homestay (2–4 Jan)",d:"Coporaque or Yanque. Ask for two nights with meals. The tourist bus Chivay → Cusco does not run January–February, so go back via Arequipa."},
+ {id:"w-sv",sev:"med",by:"2026-12-31",t:"Book Ollantaytambo for 5 Jan",d:"Festival night (Bajada de Reyes), so book ahead."},
+ {id:"w-rain",sev:"low",by:"2026-12-31",t:"Rainy season in Cusco",d:"Clear mornings, afternoon storms; plan walks for the morning and pack full rain gear."}
 ];
 
 const FESTS=[
@@ -131,7 +135,7 @@ const FESTS=[
 ];
 
 /* typical night-low / day-high in °C per stop and month (long-term averages, rounded; mountains and wind make it feel colder) */
-const CLIM={ba:{"11":[15,25],"12":[18,28]},cal:{"11":[4,15],"12":[6,18]},pn1:{"11":[4,13]},w:{"11":[3,13]},pn2:{"11":[4,13]},cal2:{"11":[4,15]},cal3:{"12":[6,18]},cha:{"11":[3,15],"12":[6,17]},rgl:{"12":[6,19]},ush:{"12":[3,12]},bar1:{"12":[7,21]},bol:{"12":[7,22]},bar:{"12":[7,21]},cor:{"12":[18,31]},nb2:{"12":[18,31]},til:{"12":[10,25]},tup:{"12":[10,27]},uyu:{"12":[4,21]},jeep:{"12":[-10,15]},spa:{"12":[8,28]},bus:{"12":[18,26]},aqp:{"12":[9,23]},colca:{"12":[3,19]},aqp2:{"12":[9,23]},cus:{"12":[7,20],"01":[7,20]},sal:{"01":[0,17]},sv:{"01":[8,22]},par:{"01":[19,28]},lim:{"01":[19,28]}};
+const CLIM={mp:{"01":[12,21]},ba:{"11":[15,25],"12":[18,28]},cal:{"11":[4,15],"12":[6,18]},pn1:{"11":[4,13]},w:{"11":[3,13]},pn2:{"11":[4,13]},cal2:{"11":[4,15]},cal3:{"12":[6,18]},cha:{"11":[3,15],"12":[6,17]},rgl:{"12":[6,19]},ush:{"12":[3,12]},bar1:{"12":[7,21]},bol:{"12":[7,22]},bar:{"12":[7,21]},cor:{"12":[18,31]},nb2:{"12":[18,31]},til:{"12":[10,25]},tup:{"12":[10,27]},uyu:{"12":[4,21]},jeep:{"12":[-10,15]},spa:{"12":[8,28]},bus:{"12":[18,26]},aqp:{"12":[9,23],"01":[9,22]},colca:{"01":[4,18]},aqp2:{"01":[9,22]},cus:{"12":[7,20],"01":[7,20]},sal:{"01":[0,17]},sv:{"01":[8,22]},par:{"01":[19,28]},lim:{"01":[19,28]}};
 const CNOTE={jeep:"Nights at the ~4,300 m refugio can drop to −10°C or colder; days are 15°C+ in the sun.",sal:"Camp at ~3,900 m is around freezing at night; the pass (~4,600 m) can be below zero.",cha:"Wind and shade make it feel colder.",w:"Wind chill can make it feel 5–10°C colder.",cal:"Wind makes it feel colder.",ush:"Wind and rain make it feel colder.",colca:"Colder in the early morning at the Cruz del Cóndor.",til:"Dry nights are cooler; afternoon storms are common.",cus:"Rainy season: dry mornings, showers in the afternoon.",sv:"Rainy season: dry mornings, showers in the afternoon."};
 
 /* schematic map */
@@ -153,14 +157,15 @@ const PLACES=[
  {id:"jeep",n:"Salar + lagoons (jeep)",lon:-67.78,lat:-22.2,stops:["jeep"],lab:"l"},
  {id:"spa",n:"San Pedro de Atacama",lon:-68.2,lat:-22.91,stops:["spa"],lab:"r",major:1},
  {id:"ari",n:"Arica",lon:-70.3,lat:-18.48,stops:["bus"],lab:"l"},
- {id:"aqp",n:"Arequipa",lon:-71.54,lat:-16.4,stops:["aqp"],lab:"r",major:1},
+ {id:"aqp",n:"Arequipa",lon:-71.54,lat:-16.4,stops:["aqp","aqp2"],lab:"r",major:1},
  {id:"cus",n:"Cusco",lon:-71.97,lat:-13.53,stops:["cus"],lab:"r",major:1},
- {id:"sal",n:"Salkantay + Machu Picchu",lon:-72.55,lat:-13.25,stops:["sal"],lab:"l"},
+ {id:"mp",n:"Machu Picchu",lon:-72.55,lat:-13.16,stops:["mp"],lab:"l",major:1},
+ {id:"col",n:"Colca valley",lon:-71.6,lat:-15.64,stops:["colca"],lab:"l"},
  {id:"sv",n:"Ollantaytambo",lon:-72.26,lat:-13.05,stops:["sv"],lab:"r"},
  {id:"lim",n:"Lima",lon:-77.04,lat:-12.05,stops:["lim"],lab:"l",major:1}
 ];
 const WAY={juj:[-65.30,-24.19],mleon:[-68.9,-50.34],calama:[-68.93,-22.46],cal:[-72.27,-50.34]};
-const SEGS=[["ba","cal","flight"],["cal","pn","road"],["pn","w","foot"],["w","pn","road"],["pn","cal","road"],["cal","cha","road"],["cha","cal","road"],["cal","mleon","road"],["mleon","cal","road"],["cal","bar","road"],["bar","bol","road"],["bol","bar","road"],["bar","cor","flight"],["cor","juj","road"],["juj","til","road"],["til","tup","road"],["tup","uyu","road"],["uyu","jeep","road"],["jeep","spa","road"],["spa","ari","road"],["ari","cus","road"],["cus","sal","foot"],["sal","sv","foot"],["sv","cus","road"],["cus","aqp","flight"],["aqp","lim","flight"]];
+const SEGS=[["ba","cal","flight"],["cal","pn","road"],["pn","w","foot"],["w","pn","road"],["pn","cal","road"],["cal","cha","road"],["cha","cal","road"],["cal","mleon","road"],["mleon","cal","road"],["cal","bar","road"],["bar","bol","road"],["bol","bar","road"],["bar","cor","flight"],["cor","juj","road"],["juj","til","road"],["til","tup","road"],["tup","uyu","road"],["uyu","jeep","road"],["jeep","spa","road"],["spa","ari","road"],["ari","aqp","road"],["aqp","col","road"],["col","aqp","road"],["aqp","cus","flight"],["cus","sv","road"],["sv","mp","road"],["mp","cus","road"],["cus","lim","flight"]];
 const VIEWS={all:[-82,-54,-56,-10],south:[-76.5,-56,-56,-32],north:[-79.5,-61.5,-25.2,-11]};
 
 /* About each place: short history, most popular visits, local food and drink.
@@ -221,6 +226,9 @@ const INFO={
  cus:{h:"Capital of the Inca empire, the 'navel of the world'. After 1533 the Spanish built churches and mansions on top of Inca walls, which survive in streets like Hatun Rumiyoc with its 12-angled stone. UNESCO World Heritage since 1983.",
   see:["Plaza de Armas and cathedral","Qorikancha (Inca sun temple)","San Blas","Sacsayhuamán","Hatun Rumiyoc's 12-angled stone","San Pedro market"],
   eat:[["Cuy al horno (roast guinea pig)",""],["Alpaca",""],["Choclo con queso","m"],["Lomo saltado","g"],["Chicha de jora (look for the red flag)",""],["Coca tea",""],["Cusqueña beer","g"]]},
+ mp:{h:"Machu Picchu was built around 1450 as an estate for the Inca ruler Pachacuti and left around the time of the Spanish conquest. Terraces, drains and fitted stone kept it standing in a very wet place.",
+  see:["Classic viewpoint from the terraces","Temple of the Sun","Intihuatana stone","Huayna Picchu or Machu Picchu Mountain (extra ticket)"],
+  eat:[["River trout",""],["Quinoa soup",""]]},
  sal:{h:"Salkantay (6,271 m) is a sacred mountain (apu) for the Quechua people. Machu Picchu was built around 1450 as an estate for the Inca ruler Pachacuti, left around the time of the Spanish conquest, and made famous in 1911 by Hiram Bingham.",
   see:["Humantay Lake","Salkantay pass","Cloud forest and coffee farms","Machu Picchu","Huayna Picchu or Machu Picchu Mountain"],
   eat:[["Trek cooks' soups and quinoa",""],["Local coffee on the farms",""],["Coca tea",""]]},
@@ -285,11 +293,12 @@ const CASH={
  jeep:{k:"stock",t:"No ATMs or cards for 3 days. Cash bolivianos for park fees, toilets, water and snacks."},
  spa:{k:"stock",t:"The hostel is cash only (US$90, ~CLP 92,000). BancoEstado is the cheapest ATM (~CLP 6,500 fee, max 400,000); ATMs can run empty at weekends. Most restaurants and tours take cards. Keep ~CLP 15,000 for Arica → Tacna."},
  bus:{k:"some",t:"Change leftover Chilean pesos into soles at exchange offices in the Arica bus terminal or in Tacna."},
- aqp:{k:"some",t:"Cards and ATMs fine. Withdraw some soles for small things."},
- nb3:{k:"stock",t:"Change your last Chilean pesos into soles in Arica or Tacna. Keep soles for the terminal fee, food and toilets on the bus."},
+ aqp:{k:"stock",t:"Plenty of ATMs. Withdraw soles for Colca: homestay, tourist ticket (~S/70) and buses are cash. Do it before 1 January."},
+ aqp2:{k:"card",t:"Cards and ATMs fine."},
  colca:{k:"some",t:"Pay the Colca tourist ticket and village extras in cash soles."},
  aqp2:{k:"card",t:"Cards and ATMs fine."},
- cus:{k:"stock",t:"Withdraw soles for the Salkantay trek: lodges, meals, transport, the entrance fee and snacks on the way (tips too if you take a guide)."},
+ cus:{k:"card",t:"Cards and ATMs fine."},
+ mp:{k:"some",t:"Bring soles for the bus up, food and lockers; ATMs in Aguas Calientes can run dry."},
  sal:{k:"stock",t:"No ATMs until Aguas Calientes. Carry cash soles for tips and extras."},
  sv:{k:"card",t:"Ollantaytambo has ATMs; cards in most restaurants."},
  lim:{k:"card",t:"Cards and ATMs everywhere."}
@@ -525,7 +534,7 @@ const STREK={id:"sal",title:"Salkantay trek",place:"Cusco region, Peru (light, l
  rules:["Machu Picchu: fixed entry time and circuit; passport required.","Don't leave rubbish; carry a small bag for it.","Altitude: ascend slowly, drink 3–4 L a day, no alcohol on NYE + the 1st if you can help it."],
  src:"Distances and altitudes vary by agency (4-day Salkantay ~52–61 km). Rechecked 24 Dec 2026 against natgoeshiking.com, traintomountain.com and salastravelperu.com; steepest gradients could not be confirmed; '~' marks estimates."
 };
-const TREKS=[WTREK,BTREK,STREK];
+const TREKS=[WTREK,BTREK];
 
 /* Ultralight trek food: extracted from GearSkeptic's Hiker Food database v2.0 (1,039 products, kcal/g) + local options. */
 const ULFOOD={
@@ -549,7 +558,7 @@ const ULFOOD={
    ["Maní tostado, almendras, nueces (nuts by weight at a dietética) ~6","Chocolate semi-amargo / 70% (Águila, Cofler, Rapanui in Bariloche) ~5.3","Mantequilla de maní (Maní King) ~6","Aceite de oliva in a small bottle ~8.8","Salamín picado grueso, queso reggianito / sardo (keep cold-ish, eat first) ~4","Alfajores (Havanna, Jorgito, Guaymallén) ~4.4","Leche en polvo entera ~5","Polenta instantánea (Presto Pronta), puré instantáneo (Maggi/Knorr), cuscús ~3.6 → add oil","Galletitas (Criollitas, Express) ~4.3; papas fritas ~5.5","Fish: atún / caballa / sardinas en aceite (cans or pouches) for protein"]],
   ["🇧🇴 Bolivia (Uyuni jeep tour)","Markets in Tupiza / Uyuni",
    ["Maní (often sold roasted in bags) ~6","Chocolate Para Ti ~5","Quinoa pops (light but low density ~3.8)","Galletas and chifles (plantain chips) ~5"]],
-  ["🇵🇪 Peru (Salkantay: lodges cook, bring snacks only)","Cusco: San Pedro market, Mercado San Blas, supermarkets (Orión, Mass)",
+  ["🇵🇪 Peru (day-hike snacks)","Cusco: San Pedro market, Mercado San Blas, supermarkets (Orión, Mass)",
    ["Pecanas (from Ica) ~6.9, maní ~6, almendras","Chocolate Sublime / Cusco craft chocolate (70%) ~5.3","Cancha serrana (toasted corn) ~4.3, habas tostadas ~4","Chifles (plantain chips) ~5","Aguaymanto / mango deshidratado ~3.3","Fish: atún en aceite (Florida) for the bus days"]]
  ],
  bari:{t:"Shopping list for 2: Frey → Jakob → Colonia Suiza (9–11 Dec: 2 breakfasts, 3 trail lunches, 2 dinners, snacks; no cow milk)",
